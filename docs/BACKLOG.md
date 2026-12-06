@@ -121,5 +121,6 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | Date | Item | Note |
 |---|---|---|
 | 2026-12-06 | PDK port, `WebArtifact` | On `main` at `1f068bc`. Real-phone check is NOW 4 |
+| 2026-12-07 | Persona room wireframe | On branch `claude/persona-room-wireframe` (built on the building and threshold branch), awaiting merge: `/floor/[persona]` with the ledger, threads and still deletion |
 | 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, gated by `ENABLE_WIREFRAMES` |
 | 2026-12-06 | Kit 06 (BRAND-BOOK v1.2 §7); landing page wireframe | Kits A to D built as components (`/dev/brand`); hero rebuilt to kit B; landing launch blocked (item 16) |

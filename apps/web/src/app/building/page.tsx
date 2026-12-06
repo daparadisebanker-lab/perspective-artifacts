@@ -55,7 +55,7 @@ export default function BuildingPage() {
               return (
                 <li key={floor.persona} className="border-stone border-b">
                   <Link
-                    href={`/threshold/${floor.persona}`}
+                    href={`/floor/${floor.persona}`}
                     className={`group flex items-start gap-4 py-5 ${
                       floor.lit ? "text-ink" : "text-muted"
                     } hover:text-ink`}
@@ -87,7 +87,8 @@ export default function BuildingPage() {
         </nav>
 
         <p className="text-ink-soft text-[15px] leading-relaxed">
-          Touch a key to your phone, or choose a floor, to open its threshold.
+          Choose a floor to enter its room, or touch a key to your phone to go straight to its
+          threshold.
         </p>
 
         <div className="mt-auto">
