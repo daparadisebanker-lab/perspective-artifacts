@@ -75,6 +75,13 @@ Components live in `apps/web/src/components/brand/` and are shown together at `/
 
 Motion follows BRAND-BOOK §7: slow, physical, one idea at a time, nothing bounces, transitions read as putting on and taking off. Respect `prefers-reduced-motion`.
 
+## Screens (wireframes)
+
+Mock data, served by `next dev` and by a production build only with `ENABLE_WIREFRAMES=1` (previews, never production).
+
+- **The building** (`/building`): the companion app's home, frame off, so bone and ink only. Floors top first, each with its stage mark (the floor numeral in the stage's frame), the persona's name, Lit or Dim, and the gestated question in italic when one is waiting. A dim floor is set in `muted`; nothing counts, nothing times. Each floor opens its threshold; so does touching its key.
+- **The threshold flow** (`/threshold/[persona]`): the four steps below, one floor end to end. The tint grows from a circle over about 2.4 s (none with `prefers-reduced-motion`), then the room is that colour and every word on it is ink: `muted` and `ink-soft` fail contrast on a tint. In session the screen says little, because the session is spoken; the one control is "Look", and the camera state is always shown. The close is the crit (what was attempted, what held, what goes to rest mode), then "I release this loop to you": the tint leaves and the seal, the page's only one, closes the session. In the product the device drives each step; the wireframe's step rail stands in for it.
+
 ## Applying it to new screens
 
 1. Start on bone with ink; add a tint only where a mind is present, and only one.

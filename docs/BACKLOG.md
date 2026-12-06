@@ -46,7 +46,7 @@ Telemetry (9) sits before the pilot features on purpose: the pilot's only output
 | 12 | **The crit** at session close (what was attempted, what held, what goes to rest mode) | Core | M | 8, 10 | Every session closes with a crit; charter tests enforce its structure |
 | 13 | **Stills on request**: "look" and "hold that", per-persona camera permission, visible capture indicator, separate consent, deletion | Core | M | 7, 10, consent decision (open question 6) | A persona without camera permission cannot capture; every capture is indicated; a user can delete any still |
 | 14 | **Rest mode**: nightly gestation on Opus-tier via the Batch API, `pg_cron` or edge functions, output as questions and provocations | Important | L | 7, 10, 12 | The next activation opens with the gestated question |
-| 15 | **The building view** with real gestated material: floors lit or dim by recency, persona rooms | Important | L | 14 | One floor works end to end with real gestated material (§6: vertical slices) |
+| 15 | **The building view** with real gestated material: floors lit or dim by recency, persona rooms. Wireframed in Kit 06 with the threshold flow (2026-12-06, `/building`) | Important | L | 14 | One floor works end to end with real gestated material (§6: vertical slices) |
 | 16 | **Landing page and waitlist**: built as a wireframe in Kit 06 (2026-12-06); launch blocked, see below | Important | M | 1, 7, 9 | Launch blockers below cleared; live on the real domain; copy passes BRAND-BOOK §10 |
 | 17 | **PWA icons and install flow** | Important | S | — | Installs to the home screen on iPhone and Android |
 | 18 | **Pilot extras** (tuning §12): living-shell texture preview, one scripted stage transition, gestated-question opening for half the cohort | Enhancement | L | 14, 15 | Each can be switched per cohort half for the A/B in tuning §12 |
@@ -121,4 +121,5 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | Date | Item | Note |
 |---|---|---|
 | 2026-12-06 | PDK port, `WebArtifact` | On `main` at `1f068bc`. Real-phone check is NOW 4 |
+| 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, gated by `ENABLE_WIREFRAMES` |
 | 2026-12-06 | Kit 06 (BRAND-BOOK v1.2 §7); landing page wireframe | Kits A to D built as components (`/dev/brand`); hero rebuilt to kit B; landing launch blocked (item 16) |
