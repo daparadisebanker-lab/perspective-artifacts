@@ -28,12 +28,7 @@ export type SessionState = "idle" | "starting" | "started" | "paused" | "stoppin
 
 /** Stream (capability) lifecycle — mirrors DAT's Stream states. */
 export type StreamState =
-  | "stopped"
-  | "waitingForDevice"
-  | "starting"
-  | "streaming"
-  | "paused"
-  | "stopping";
+  "stopped" | "waitingForDevice" | "starting" | "streaming" | "paused" | "stopping";
 
 /** Transport link between companion and artifact. */
 export type LinkState = "disconnected" | "connecting" | "connected";
@@ -50,11 +45,7 @@ export type DeviceEvent =
 export type PermissionKind = "microphone" | "camera";
 
 export type PermissionStatus =
-  | "granted"
-  | "grantedOnce"
-  | "denied"
-  | "notDetermined"
-  | "unavailable";
+  "granted" | "grantedOnce" | "denied" | "notDetermined" | "unavailable";
 
 /**
  * Camera stream configuration — DAT's exact quality ladder, kept so the
