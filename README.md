@@ -1,7 +1,9 @@
 # Perspective Artifacts
 
-Startup project repository for Perspective Artifacts.
+A wearable system of discipline-specific AI minds: one intelligent core, many selves.
+
+This repository holds the software: the persona runtime, the voice loop, the hardware-abstraction layer (PDK) and the companion PWA ("the building"). See `CLAUDE.md` for the architecture contract, non-negotiables and Phase A build order.
 
 ## Getting started
 
-_To be filled in as the project takes shape._
+Commands will be recorded here once the pnpm workspace exists.
