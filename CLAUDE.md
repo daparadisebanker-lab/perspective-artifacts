@@ -16,6 +16,8 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 | `docs/TECH-STACK.md` (v2.1, 2026-12-05) | Architecture contract: persona runtime, memory, voice loop, PDK, app, hardware ladder |
 | `docs/PRODUCT-CONCEPT-TUNING-2026-11-17.md` (ratified 2026-11-18) | **Overrides TECH-STACK where they conflict**: stills camera, the NFC key, the crit, stages, living shell, persona tint, practice ledger |
 | `docs/BRAND-BOOK.md` | Lexicon, two registers, wording rules, design system |
+| `docs/PARAMETRIC-DOCTRINE.md` | One grammar for charters and shells: the parametric model the configurator consumes (§6 amended by the tuning doc) |
+| `docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md` | Pilot design behind the telemetry in §6 and the stills consent note. Written for Amsterdam; method current, geography being re-based to Paris |
 
 If `docs/` is missing these files, ask Muaaz to copy them in from the Project. Do not reconstruct them from memory.
 
