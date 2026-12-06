@@ -184,7 +184,7 @@ export function createBrowserPlatform(): WebPlatform {
     async queryPermission(kind) {
       if (typeof navigator === "undefined" || !navigator.permissions) return "unsupported";
       try {
-        const status = await navigator.permissions.query({ name: kind as PermissionName });
+        const status = await navigator.permissions.query({ name: kind });
         return status.state satisfies PlatformPermission;
       } catch (error) {
         // Some browsers do not know the "microphone"/"camera" names and throw TypeError.

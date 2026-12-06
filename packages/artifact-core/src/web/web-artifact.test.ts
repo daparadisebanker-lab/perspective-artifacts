@@ -55,7 +55,7 @@ class FakePlatform implements WebPlatform {
   still: Promise<Uint8Array> = Promise.resolve(new Uint8Array([1, 2, 3]));
   stillRequests: { config: CameraConfiguration; mimeType: PhotoData["mimeType"] }[] = [];
   permission: PlatformPermission = "prompt";
-  promptError: unknown = null;
+  promptError: Error | null = null;
 
   async resumeAudio(): Promise<void> {
     this.resumeCalls++;
