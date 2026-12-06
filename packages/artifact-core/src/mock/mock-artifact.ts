@@ -36,6 +36,7 @@ export class MockArtifact implements ArtifactAdapter {
   private readonly permissions = new Map<PermissionKind, PermissionStatus>();
   private readonly audioIns: MockAudioIn[] = [];
   private readonly cameras: MockCamera[] = [];
+  private readonly audioOuts: MockAudioOut[] = [];
 
   constructor(info?: Partial<DeviceInfo>) {
     this.info = {
@@ -87,6 +88,14 @@ export class MockArtifact implements ArtifactAdapter {
     for (const stream of this.audioIns) stream.feed(chunk);
   }
 
+  /**
+   * The speakers created on this artifact, oldest first, for tests to see
+   * what is queued and whether barge-in flushed it.
+   */
+  get speakers(): readonly MockSpeaker[] {
+    return this.audioOuts;
+  }
+
   /** Push a simulated camera frame into every active CameraStream. */
   feedFrame(frame: VideoFrame): void {
     for (const camera of this.cameras) camera.feed(frame);
@@ -119,7 +128,9 @@ export class MockArtifact implements ArtifactAdapter {
 
   createAudioOut(config: AudioConfiguration): AudioOutStream | null {
     if (!this.info.capabilities.includes("audioOut")) return null;
-    return new MockAudioOut(config);
+    const stream = new MockAudioOut(config);
+    this.audioOuts.push(stream);
+    return stream;
   }
 
   createCamera(config: CameraConfiguration): CameraStream | null {
@@ -169,10 +180,17 @@ class MockAudioIn implements AudioInStream {
   }
 }
 
-class MockAudioOut implements AudioOutStream {
+/** What a test can see of a mock speaker. */
+export interface MockSpeaker {
+  /** Chunks queued for playback and not yet heard. Barge-in empties it. */
+  readonly queue: readonly AudioChunk[];
+  /** How many times barge-in flushed the queue. */
+  readonly interruptions: number;
+}
+
+class MockAudioOut implements AudioOutStream, MockSpeaker {
   readonly state = new StatePublisher<StreamState>("stopped");
-  /** Everything "played", inspectable in tests. */
-  readonly played: AudioChunk[] = [];
+  readonly queue: AudioChunk[] = [];
   /** How many times barge-in flushed the queue. */
   interruptions = 0;
 
@@ -187,12 +205,12 @@ class MockAudioOut implements AudioOutStream {
   }
 
   play(chunk: AudioChunk): void {
-    if (this.state.value === "streaming") this.played.push(chunk);
+    if (this.state.value === "streaming") this.queue.push(chunk);
   }
 
   interrupt(): void {
     this.interruptions += 1;
-    this.played.length = 0;
+    this.queue.length = 0;
   }
 }
 

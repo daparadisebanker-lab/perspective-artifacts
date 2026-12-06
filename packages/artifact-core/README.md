@@ -47,7 +47,7 @@ mock.don(); // session resumes
 
 `MockArtifact` lifecycle verbs map to real glasses physics: `powerOn/powerOff` (battery),
 `unfold/fold` (hinge as connectivity switch; folding ends the session), `don/doff` (wearing;
-doffing pauses). Test hooks: `feedAudio`, `feedFrame`, `simulateError`, `setPermission`.
+doffing pauses). Test hooks: `feedAudio`, `feedFrame`, `simulateError`, `setPermission`, and `speakers` (what each speaker has queued, and how often barge-in flushed it).
 
 ## Camera: glance, not gaze
 

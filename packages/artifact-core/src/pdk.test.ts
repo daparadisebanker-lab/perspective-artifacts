@@ -172,17 +172,28 @@ describe("DeviceSession on MockArtifact", () => {
     expect(received).toEqual([2]);
   });
 
-  it("audio out supports barge-in", async () => {
+  it("barge-in flushes what is queued and keeps the speaker streaming", async () => {
     mock.powerOn();
     mock.unfold();
     const session = Artifacts.createSession(autoSelector());
     await session.start();
     const speaker = session.addAudioOut({ sampleRate: 24000, channels: 1 });
     expect(speaker).not.toBeNull();
+    const [seen] = mock.speakers;
     speaker?.start();
     speaker?.play(chunk(1));
+    speaker?.play(chunk(2));
+    expect(seen?.queue.map((c) => c.timestamp)).toEqual([1, 2]);
+
+    // The wearer speaks over the persona: the rest of its sentence must not play.
     speaker?.interrupt();
+    expect(seen?.queue).toEqual([]);
+    expect(seen?.interruptions).toBe(1);
     expect(speaker?.state.value).toBe("streaming");
+
+    // The persona's next reply plays normally.
+    speaker?.play(chunk(3));
+    expect(seen?.queue.map((c) => c.timestamp)).toEqual([3]);
   });
 
   it("returns null for a capability the artifact lacks", async () => {
