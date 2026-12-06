@@ -168,3 +168,23 @@ Ritual adherence is the single most important signal. Instrument from day one: a
 - Architecture questions: `docs/TECH-STACK.md`, overridden by the tuning doc.
 - Anything that would change the thesis, pricing or the rituals: stop and ask Muaaz. Don't decide it in code.
 - Make reasonable calls on everything else and note the assumption in the PR description.
+
+## 12. Review gates (run before anything merges to `main`)
+
+Every change passes the gates for what it touches. Run them on the branch, fix or record what they find, and list in the PR description which gates ran and what they found. The backlog and its priority order live in `docs/BACKLOG.md`; update it when an item moves.
+
+| The change touches | Gate (skill) | What it must confirm |
+|---|---|---|
+| Any code | `code-review` | No correctness bugs. CI green (typecheck, lint, test, build, format). |
+| Supabase, RLS, keys, or anything a persona captures | `security-review` | Persona isolation holds at the database layer (§3.2); captured content cannot alter charters or tool permissions (§3.6); no service-role key in client paths. |
+| A substantial new piece, before it is built | `engineering:system-design`, then `engineering:architecture` | A design and an ADR exist first. ADRs live in `docs/adr/`. |
+| Tests | `engineering:testing-strategy` | Tests run against `MockArtifact` or fakes, never hardware. Charters change only with the charter test suite green. |
+| Persona runtime, voice loop, any Claude call | `ai-support-engine` (audit mode) | Production checklist only. Its model table is outdated: ignore its model picks and follow §2 (verify IDs at docs.claude.com). |
+| A screen (the building, landing, configurator) | `design:accessibility-review`, `design:design-critique`, `visual-audit` | WCAG 2.1 AA; the design system in §8; the brand book's visual direction (BRAND-BOOK §7). Motion through `motion-and-soul` (slow, nothing bounces); in-page modes such as the configurator through `scoped-experience-design`. |
+| Product copy | `design:ux-copy` | The lexicon (BRAND-BOOK §4) and the atelier register. |
+| Landing page or other market-facing copy | `copy-messaging-audit`, constrained | It optimizes for conversion; the brand book wants quiet confidence. Its output must pass BRAND-BOOK §10's three questions: our vocabulary? survives being read aloud slowly? shows a meter? Hype vocabulary is rejected (§3.8). Nothing may describe the shell-ID connector or the memory-to-geometry method before patent review. |
+| Deploys, migrations, environment changes | `engineering:deploy-checklist` | Migrations via the Supabase CLI, RLS on every new table, a rollback path. |
+| Pilot interviews and results | `design:user-research`, `design:research-synthesis` | Evidence for the validation plan (`docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md`). |
+| The backlog itself | `anthropic-skills:product-owner`, `engineering:tech-debt` | Re-run when a phase closes or priorities feel wrong. |
+
+Not used here: `master-orchestrator` (acts unprompted, which defeats deliberate gates), multi-agent skills (`agent-network`, `creativity-engineer`), and venture-side skills (`production-engine`), which belong in the Project.
