@@ -6,6 +6,14 @@ export type { ArtifactAdapter } from "./adapter";
 export type { AudioInStream, AudioOutStream } from "./capabilities/audio-stream";
 export type { CameraStream } from "./capabilities/camera-stream";
 export { MockArtifact } from "./mock/mock-artifact";
+export { WebArtifact, type WebArtifactOptions } from "./web/web-artifact";
+export { createBrowserPlatform } from "./web/browser-platform";
+export type {
+  MicrophoneSource,
+  PlatformPermission,
+  ScheduledPlayback,
+  WebPlatform,
+} from "./web/web-platform";
 export type {
   ArtifactKind,
   AudioChunk,

@@ -64,6 +64,7 @@ export interface AudioConfiguration {
 
 /** A chunk of PCM audio flowing to or from the artifact. */
 export interface AudioChunk {
+  /** Samples in [-1, 1], interleaved (L R L R ...) when `channels` is 2. */
   pcm: Float32Array;
   sampleRate: number;
   channels: number;
