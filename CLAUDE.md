@@ -44,7 +44,7 @@ charters/                   Versioned persona charters (one folder per persona)
 docs/                       Canonical project docs (section 1)
 ```
 
-The PDK was first scaffolded in the old workspace at `02-validation/prototype/packages/artifact-core/`. Port it rather than rewriting it, if Muaaz can supply it.
+The PDK was first scaffolded in the old workspace at `02-validation/prototype/packages/artifact-core/` and was ported into `packages/artifact-core/` on 2026-12-05 (see its README for the two bugs fixed in the port).
 
 ### Commands
 

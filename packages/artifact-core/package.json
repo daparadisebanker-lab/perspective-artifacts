@@ -1,14 +1,14 @@
 {
   "name": "@perspective/artifact-core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
-  "description": "The PDK: hardware-abstraction layer. Zero runtime dependencies.",
+  "description": "The Perspective Device Kit (PDK): hardware-abstraction layer. Sessions, capabilities, publishers, mock artifact. Zero runtime dependencies.",
   "type": "module",
   "exports": {
     ".": "./src/index.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run"
   }
 }
