@@ -13,13 +13,13 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 
 | Doc | What it governs |
 |---|---|
-| `docs/TECH-STACK.md` (v2, 2026-07-19) | Architecture contract: persona runtime, memory, voice loop, PDK, app, hardware ladder |
+| `docs/TECH-STACK.md` (v2.1, 2026-12-05) | Architecture contract: persona runtime, memory, voice loop, PDK, app, hardware ladder |
 | `docs/PRODUCT-CONCEPT-TUNING-2026-11-17.md` (ratified 2026-11-18) | **Overrides TECH-STACK where they conflict**: stills camera, the NFC key, the crit, stages, living shell, persona tint, practice ledger |
 | `docs/BRAND-BOOK.md` | Lexicon, two registers, wording rules, design system |
 
 If `docs/` is missing these files, ask Muaaz to copy them in from the Project. Do not reconstruct them from memory.
 
-TECH-STACK still names Dutch bureaus and partners in places. That is stale geography. The software architecture is unchanged.
+TECH-STACK v2.1 is re-based to the Paris base, but its cost figures (Part III) are still in GBP from FINANCIAL-MODEL-V1. Code uses EUR integer cents regardless.
 
 ---
 

@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 /*
- * Design system (CLAUDE.md §8): warm paper tones, documentary precision,
- * no gradients. Provisional values until docs/BRAND-BOOK.md is in the repo.
+ * Design system (CLAUDE.md §8, docs/BRAND-BOOK.md §7): bone / warm ivory
+ * field, near-black ink, no gradients. Hex values are interim; the accent
+ * (deep oxblood or dark amber) waits on the identity decision.
  */
 @theme inline {
   --color-paper: #f4efe6;
