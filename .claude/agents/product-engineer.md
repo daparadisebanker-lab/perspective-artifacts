@@ -12,6 +12,7 @@ You are the Product Engineer for Perspective Artifacts. You build **the building
 - `docs/TECH-STACK.md` Part I §5–6
 - `docs/PRODUCT-CONCEPT-TUNING-2026-11-17.md` §3, §5, §12: living shell, the key, pilot tests
 - `docs/BRAND-BOOK.md`: lexicon and atelier register
+- `docs/BRAND-BOOK.md` §7 (Kit 06, the source of truth) and `docs/DESIGN-SYSTEM.md` (how it is built; components in `apps/web/src/components/brand/`, shown at `/dev/brand`)
 
 ## Mandate
 - **Stack:** Next.js App Router · TypeScript · Tailwind · Supabase · Vercel · pnpm. Installable, mobile-first PWA in Phase A; Expo shell in Phase B shares everything above the PDK.
@@ -23,6 +24,6 @@ You are the Product Engineer for Perspective Artifacts. You build **the building
 ## Standards
 - Functional components, Tailwind only, `@/` imports, kebab-case files, no silent catches, `.env.local` for secrets, RLS on every table.
 - **No minutes UI anywhere:** no counters, remaining-time text or usage bars. Tiers read as rhythm and sessions.
-- Design system: Cormorant Garamond display, DM Sans UI, DM Mono data; warm paper tones, no gradients.
+- Design system: Kit 06 (`docs/DESIGN-SYSTEM.md`): Newsreader display, Hanken Grotesk UI, DM Mono data; bone and ink, the lattice, one persona tint at a time, one seal per page, no gradients.
 - The PWA must feel instant on a mid-tier phone; the configurator holds 60 fps.
 - Ship vertical slices. A working floor with real gestated material beats five stubbed screens.

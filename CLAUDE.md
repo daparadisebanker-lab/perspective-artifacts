@@ -15,7 +15,8 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 |---|---|
 | `docs/TECH-STACK.md` (v2.1, 2026-12-05) | Architecture contract: persona runtime, memory, voice loop, PDK, app, hardware ladder |
 | `docs/PRODUCT-CONCEPT-TUNING-2026-11-17.md` (ratified 2026-11-18) | **Overrides TECH-STACK where they conflict**: stills camera, the NFC key, the crit, stages, living shell, persona tint, practice ledger |
-| `docs/BRAND-BOOK.md` | Lexicon, two registers, wording rules, design system |
+| `docs/BRAND-BOOK.md` (v1.2) | Lexicon, two registers, wording rules, the working visual identity (§7, Kit 06) |
+| `docs/DESIGN-SYSTEM.md` | How Kit 06 is built in code: tokens, components, contrast, the rules for new screens |
 | `docs/PARAMETRIC-DOCTRINE.md` | One grammar for charters and shells: the parametric model the configurator consumes (§6 amended by the tuning doc) |
 | `docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md` | Pilot design behind the telemetry in §6 and the stills consent note. Written for Amsterdam; method current, geography being re-based to Paris |
 
@@ -141,8 +142,11 @@ Ritual adherence is the single most important signal. Instrument from day one: a
 
 ## 8. Design system (the building, landing, configurator)
 
-- Type: **Cormorant Garamond** (display) · **DM Sans** (UI) · **DM Mono** (data)
-- Warm paper tones, documentary precision, **no gradients**
+- Source of truth: `docs/BRAND-BOOK.md` §7 (Kit 06 — Atelier, with Lattice and Tint). Design canvas: "Perspective Artifacts — Brand Kit Explorations". Kit 06 is the direction for the landing page and every screen and wireframe. In code: `docs/DESIGN-SYSTEM.md`, reference artboards in `docs/brand/`, tokens in `apps/web/src/app/globals.css`.
+- Type: **Newsreader** (display, Light / Light Italic) · **Hanken Grotesk** (UI, body) · **DM Mono** (specs, dates, labels)
+- Brand shell: Bone `#EEE8DD` · Ivory `#F7F3EC` · Nylon `#D8D2C8` (12 px lattice, texture only) · Ink `#1B1916` · Oxblood `#6B2420` (the seal, one per page) · Stone `#A79E90` (hairlines only)
+- Persona tints: Rose `#C98A86` · Sage `#8FA58A` · Amber `#C9A15A` · Slate `#7E8FB0`. Only while that persona is active; never in the brand shell, never as text colour. They enter as a circle and settle, never a wipe.
+- Documentary precision, roman numerals for floors, **no gradients**
 - Atelier register in product copy: ceremony over convenience, quiet confidence, almost no numbers
 - The PWA must feel instant on a mid-tier phone, and the configurator must hold 60 fps
 - The daily shareable card must be screenshot-worthy. Its craft is a feature.

@@ -155,8 +155,8 @@ export function PdkBench() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col gap-6 px-6 py-10 font-sans">
       <header className="flex flex-col gap-1">
-        <h1 className="font-display text-4xl font-medium">PDK bench</h1>
-        <p className="text-ink-soft text-sm">Development only. WebArtifact on this device.</p>
+        <h1 className="font-display text-4xl font-light">PDK bench</h1>
+        <p className="text-muted text-sm">Development only. WebArtifact on this device.</p>
       </header>
 
       <section className="flex flex-wrap gap-2">
@@ -211,16 +211,16 @@ export function PdkBench() {
         </dd>
       </dl>
 
-      <div className="bg-paper-deep h-2 w-full" aria-label="Microphone level">
+      <div className="bg-nylon h-2 w-full" aria-label="Microphone level">
         <div className="bg-ink h-2" style={{ width: `${Math.min(100, level * 400)}%` }} />
       </div>
 
       {stillUrl ? (
         // eslint-disable-next-line @next/next/no-img-element -- a local blob URL
-        <img src={stillUrl} alt="Captured still" className="border-rule w-full border" />
+        <img src={stillUrl} alt="Captured still" className="border-stone w-full border" />
       ) : null}
 
-      <ol className="text-ink-soft font-mono text-xs" data-testid="log">
+      <ol className="text-muted font-mono text-xs" data-testid="log">
         {log.map((line, index) => (
           <li key={`${index}-${line}`}>{line}</li>
         ))}

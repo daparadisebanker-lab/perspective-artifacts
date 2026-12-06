@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Logo system — Perspective Artifacts</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6B2420}a:hover{color:#1B1916}
+</style>
+</helmet>
+<div style="width: 1200px; min-height: 1640px; box-sizing: border-box; padding: 72px; background: #EEE8DD; color: #1B1916; font-family: 'Hanken Grotesk', sans-serif; display: flex; flex-direction: column; gap: 48px">
+
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; border-top: 2px solid #1B1916; padding-top: 12px; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em">
+<span>A · Logo system</span><span>Kit 06</span><span>Perspective Artifacts</span><span style="text-align: right">Working name</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+
+<div style="background-color: #F7F3EC; background-image: repeating-linear-gradient(0deg, rgba(27,25,22,0.06) 0 1px, transparent 1px 12px), repeating-linear-gradient(90deg, rgba(27,25,22,0.06) 0 1px, transparent 1px 12px); border: 1px solid #A79E90; height: 440px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Primary · stacked</span>
+<div style="display: flex; flex-direction: column; gap: 6px; align-self: center">
+<span style="font-family: 'Newsreader', serif; font-weight: 400; font-size: 76px; line-height: 1">Perspective</span>
+<span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 76px; line-height: 1">Artifacts</span>
+</div>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #5E574D">Newsreader 400 over 300 italic · leading 1.0 · left-aligned lines</span>
+</div>
+
+<div style="background: #F7F3EC; border: 1px solid #A79E90; height: 440px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Seal · the closing mark</span>
+<div style="align-self: center; width: 220px; height: 220px; border-radius: 50%; background: #6B2420; display: flex; align-items: center; justify-content: center; position: relative">
+<div style="position: absolute; inset: 12px; border-radius: 50%; border: 1px solid #C98E87"></div>
+<span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 84px; color: #F7F3EC; line-height: 1">P·A</span>
+</div>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #5E574D">Oxblood #6B2420 · one per page · closes letters, the box, the session</span>
+</div>
+
+<div style="background: #F7F3EC; border: 1px solid #A79E90; height: 240px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Horizontal · nav and footers</span>
+<span style="font-family: 'Newsreader', serif; font-size: 48px; line-height: 1">Perspective <span style="font-style: italic; font-weight: 300">Artifacts</span></span>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #5E574D">One line, roman then italic · min 120 px wide</span>
+</div>
+
+<div style="background: #F7F3EC; border: 1px solid #A79E90; height: 240px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Stamp · core, app icon, favicon</span>
+<div style="display: flex; align-items: end; gap: 24px">
+<div style="width: 96px; height: 96px; background: #1B1916; color: #F7F3EC; display: flex; align-items: center; justify-content: center; font-family: 'DM Mono', monospace; font-size: 30px">PA</div>
+<div style="width: 48px; height: 48px; background: #1B1916; color: #F7F3EC; display: flex; align-items: center; justify-content: center; font-family: 'DM Mono', monospace; font-size: 16px">PA</div>
+<div style="width: 24px; height: 24px; background: #1B1916; color: #F7F3EC; display: flex; align-items: center; justify-content: center; font-family: 'DM Mono', monospace; font-size: 9px">PA</div>
+</div>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; color: #5E574D">DM Mono 400 · square · 96 / 48 / 24 px</span>
+</div>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #1B1916; padding-bottom: 10px">
+<h2 style="margin: 0; font-family: 'Newsreader', serif; font-weight: 400; font-size: 30px">On every ground</h2>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Ink on light · ivory on dark · ink on any tint</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<div style="background: #EEE8DD; border: 1px solid #A79E90; height: 180px; display: flex; flex-direction: column; justify-content: center; padding: 24px; box-sizing: border-box"><span style="font-family: 'Newsreader', serif; font-size: 30px; line-height: 1">Perspective</span><span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 30px; line-height: 1">Artifacts</span></div>
+<div style="background: #1B1916; color: #F7F3EC; height: 180px; display: flex; flex-direction: column; justify-content: center; padding: 24px; box-sizing: border-box"><span style="font-family: 'Newsreader', serif; font-size: 30px; line-height: 1">Perspective</span><span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 30px; line-height: 1">Artifacts</span></div>
+<div style="background: #C9A15A; height: 180px; display: flex; flex-direction: column; justify-content: center; padding: 24px; box-sizing: border-box"><span style="font-family: 'Newsreader', serif; font-size: 30px; line-height: 1">Perspective</span><span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 30px; line-height: 1">Artifacts</span></div>
+<div style="background: #8FA58A; height: 180px; display: flex; flex-direction: column; justify-content: center; padding: 24px; box-sizing: border-box"><span style="font-family: 'Newsreader', serif; font-size: 30px; line-height: 1">Perspective</span><span style="font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; font-size: 30px; line-height: 1">Artifacts</span></div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; border-top: 2px solid #1B1916; padding-top: 16px; font-size: 14px; line-height: 1.55">
+<p style="margin: 0"><strong style="font-weight: 600">Clear space:</strong> the height of the "P" on every side. Nothing enters it, including the seal.</p>
+<p style="margin: 0"><strong style="font-weight: 600">Working name:</strong> mark applications "Perspective Artifacts (working name)". The system re-sets under Patina or Lente without changing anything else.</p>
+<p style="margin: 0"><strong style="font-weight: 600">Never:</strong> the wordmark in a tint colour, the seal in any colour but oxblood, outlines, shadows, or the two lines centred.</p>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1640}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

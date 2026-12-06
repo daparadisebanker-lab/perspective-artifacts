@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Landing page hero — Perspective Artifacts</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1B1916}a:hover{color:#6B2420}
+</style>
+</helmet>
+<div style="min-height: 900px; box-sizing: border-box; background: #EEE8DD; color: #1B1916; font-family: 'Hanken Grotesk', sans-serif; display: flex; flex-direction: column">
+
+<nav style="width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 28px clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #A79E90" aria-label="Main">
+<a href="#" style="text-decoration: none; font-family: 'Newsreader', serif; font-size: 24px; line-height: 1">Perspective <span style="font-style: italic; font-weight: 300">Artifacts</span></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px">
+<a href="#building" style="text-decoration: none; padding: 12px 0">The building</a>
+<a href="#shells" style="text-decoration: none; padding: 12px 0">The shells</a>
+<a href="#waitlist" style="text-decoration: none; padding: 12px 0; border-bottom: 1px solid #1B1916">Founding waitlist</a>
+</div>
+</nav>
+
+<main style="flex-grow: 1; width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: clamp(40px, 6vw, 88px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 72px); align-items: center">
+
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #5E574D">One intelligent core, many selves</span>
+<h1 style="margin: 0; font-family: 'Newsreader', serif; font-weight: 300; font-size: clamp(44px, 5.6vw, 84px); line-height: 1.02; letter-spacing: -0.015em">You wear the glasses and you accept <span style="font-style: italic">who you are becoming.</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 34rem; color: #4A443C">A wearable system of discipline-specific minds. Each frame is a room for one practice, with its own mentor, its own memory and its own light.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<a href="#waitlist" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: #1B1916; color: #F7F3EC; text-decoration: none; font-size: 16px; font-weight: 500">Join the founding waitlist</a>
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Limited · instrumented · first</span>
+</div>
+</div>
+
+<figure style="flex: 1 1 420px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; aspect-ratio: 4 / 5; max-height: 640px; overflow: hidden; background-color: #D8D2C8; background-image: repeating-linear-gradient(0deg, rgba(27,25,22,0.10) 0 1px, transparent 1px 12px), repeating-linear-gradient(90deg, rgba(27,25,22,0.10) 0 1px, transparent 1px 12px); display: flex; align-items: center; justify-content: center">
+<div style="position: absolute; right: -12%; top: -10%; width: 70%; aspect-ratio: 1 / 1; border-radius: 50%; background: {{tint}}; opacity: 0.5" aria-hidden="true"></div>
+<div style="position: relative; background: #F7F3EC; border: 1px solid #A79E90; padding: 20px 24px; max-width: 70%; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">Photograph to come</span>
+<span style="font-size: 15px; line-height: 1.5">One printed shell on bone paper, shot like jewellery in daylight, lens tinted.</span>
+</div>
+</div>
+<figcaption style="display: flex; justify-content: space-between; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D"><span>Nº 03 · The writer</span><span>PA-11 · 1 of 1</span></figcaption>
+</figure>
+
+</main>
+
+<div style="width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 18px clamp(20px, 5vw, 72px); border-top: 1px solid #A79E90; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5E574D">
+<span>Floor I of VI — the threshold</span>
+<span>Designed in Paris</span>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tint":{"editor":"color","default":"#C9A15A","options":["#C98A86","#8FA58A","#C9A15A","#7E8FB0"]},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return { tint: this.props.tint ?? '#C9A15A' };
+}
+}
+</script>
+</body>
+</html>

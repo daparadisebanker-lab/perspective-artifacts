@@ -1,23 +1,96 @@
 @import "tailwindcss";
 
 /*
- * Design system (CLAUDE.md §8, docs/BRAND-BOOK.md §7): bone / warm ivory
- * field, near-black ink, no gradients. Hex values are interim; the accent
- * (deep oxblood or dark amber) waits on the identity decision.
+ * Kit 06 — Atelier, with Lattice and Tint. The design system for every
+ * surface: docs/DESIGN-SYSTEM.md (source values in docs/brand/).
+ *
+ * Always: bone and ink first, hairline rules, roman numerals for floors,
+ * mono for any spec, the lattice as texture, one persona tint at a time and
+ * only while a mind is present, one seal per page.
+ * Never: gradients, tints as text colours or in the brand shell, glossy
+ * renders, specs that overstate, any number that reads like a meter.
  */
 @theme inline {
-  --color-paper: #f4efe6;
-  --color-paper-deep: #ebe3d6;
-  --color-rule: #d8cfc0;
-  --color-ink: #1f1b16;
-  --color-ink-soft: #5b5248;
+  /* The press */
+  --color-bone: #eee8dd; /* field */
+  --color-ivory: #f7f3ec; /* raised */
+  --color-nylon: #d8d2c8; /* texture, with the lattice */
+  --color-ink: #1b1916; /* text, the core */
+  --color-oxblood: #6b2420; /* the seal: once per page */
+  --color-stone: #a79e90; /* hairlines only, never text */
 
-  --font-display: var(--font-cormorant-garamond);
-  --font-sans: var(--font-dm-sans);
+  /* Text on the press */
+  --color-ink-soft: #4a443c; /* secondary body */
+  --color-muted: #5e574d; /* labels, captions */
+  --color-ivory-muted: #cfc6b8; /* labels on ink */
+
+  /* Persona tints: the lens, the lit floor, the threshold. Never text, never the brand shell. */
+  --color-tint-rose: #c98a86; /* the artist */
+  --color-tint-sage: #8fa58a; /* the botanist */
+  --color-tint-amber: #c9a15a; /* the writer */
+  --color-tint-slate: #7e8fb0; /* the businessman */
+
+  /* On the object (kit D): the seal's inner ring, and engraving on dyed PA-11. Object specimens only. */
+  --color-seal-ring: #c98e87;
+  --color-shell-dyed: #3b2a2a;
+  --color-engraving: #d9c7bc;
+
+  --font-display: var(--font-newsreader);
+  --font-sans: var(--font-hanken-grotesk);
   --font-mono: var(--font-dm-mono);
 }
 
-body {
-  background: var(--color-paper);
-  color: var(--color-ink);
+/* The 12 px grid of the printed shell. A drawn pattern, not a colour gradient. */
+@utility lattice {
+  background-image:
+    repeating-linear-gradient(0deg, rgb(27 25 22 / 0.06) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(90deg, rgb(27 25 22 / 0.06) 0 1px, transparent 1px 12px);
+}
+
+@utility lattice-mid {
+  background-image:
+    repeating-linear-gradient(0deg, rgb(27 25 22 / 0.1) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(90deg, rgb(27 25 22 / 0.1) 0 1px, transparent 1px 12px);
+}
+
+@utility lattice-strong {
+  background-image:
+    repeating-linear-gradient(0deg, rgb(27 25 22 / 0.12) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(90deg, rgb(27 25 22 / 0.12) 0 1px, transparent 1px 12px);
+}
+
+/* DM Mono caps: section labels, specs, dates. */
+@utility label {
+  font-family: var(--font-dm-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* In the base layer, so utility classes always win over these defaults. */
+@layer base {
+  body {
+    background: var(--color-bone);
+    color: var(--color-ink);
+  }
+
+  a {
+    color: var(--color-oxblood);
+  }
+
+  a:hover {
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }

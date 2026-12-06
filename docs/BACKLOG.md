@@ -47,9 +47,22 @@ Telemetry (9) sits before the pilot features on purpose: the pilot's only output
 | 13 | **Stills on request**: "look" and "hold that", per-persona camera permission, visible capture indicator, separate consent, deletion | Core | M | 7, 10, consent decision (open question 6) | A persona without camera permission cannot capture; every capture is indicated; a user can delete any still |
 | 14 | **Rest mode**: nightly gestation on Opus-tier via the Batch API, `pg_cron` or edge functions, output as questions and provocations | Important | L | 7, 10, 12 | The next activation opens with the gestated question |
 | 15 | **The building view** with real gestated material: floors lit or dim by recency, persona rooms | Important | L | 14 | One floor works end to end with real gestated material (§6: vertical slices) |
-| 16 | **Landing page and waitlist**, lens preference captured | Important | M | 1; see open question 3 | Live on the real domain, instrumented, copy passes BRAND-BOOK §10 |
+| 16 | **Landing page and waitlist**: built as a wireframe in Kit 06 (2026-12-06); launch blocked, see below | Important | M | 1, 7, 9 | Launch blockers below cleared; live on the real domain; copy passes BRAND-BOOK §10 |
 | 17 | **PWA icons and install flow** | Important | S | — | Installs to the home screen on iPhone and Android |
 | 18 | **Pilot extras** (tuning §12): living-shell texture preview, one scripted stage transition, gestated-question opening for half the cohort | Enhancement | L | 14, 15 | Each can be switched per cohort half for the A/B in tuning §12 |
+
+**Landing page launch blockers** (item 16, all open):
+
+- **Photography:** three placeholders mark where atelier photography goes (one printed shell shot like jewellery, the shell held, the lattice close). No stock imagery or renders may stand in (BRAND-BOOK §7).
+- **The waitlist store:** the form validates but keeps nothing until the Supabase project exists (item 7); it tells the visitor so.
+- **Privacy notice and consent wording:** needed before any email is stored (GDPR; the CNIL as lead authority).
+- **Telemetry:** the page must be instrumented from day one (item 9).
+- **Prices:** €12.99 / €19.99 / €34.99 are the dossier's EUR working prices; FINANCIAL-MODEL v2 confirms them with French VAT.
+- **Copy:** the brand book's own lines are used where it gives them; the rest are drafts for the founder and the copy gates (CLAUDE.md §12).
+- **Patent check:** confirm before launch that nothing on the page describes the shell-ID connector or the memory-to-geometry method (tuning §13).
+- **"Designed in Paris":** kit B puts it in the hero strip and the footer carries it too. BRAND-BOOK §8 allows it "once the base is real": confirm before launch.
+- **BRAND-BOOK §8:** still describes a near-black hero; kit B made it bone. The brand book's owner updates §8.
+- **Domain** and a Vercel production project.
 
 Core items are 13 of 18 (72%), above the product-owner skill's 40% guideline. That reflects Phase A's purpose: the build order in CLAUDE.md §6 is the minimum the pilot needs, and only items 14 to 18 can slip without invalidating the pilot.
 
@@ -86,7 +99,7 @@ Scored with the `engineering:tech-debt` method: priority = (impact + risk) × (6
 
 1. **Speech providers and keys.** Which STT and TTS providers, and who holds the Anthropic, STT and TTS keys? Blocks 5 and 6.
 2. **Accounts and regions.** Who owns the Supabase and Vercel projects? Recommendation: an EU region for Supabase (GDPR, with the CNIL as lead authority). Blocks 4 and 7.
-3. **Move the landing page earlier?** It is step 6 in CLAUDE.md §6, but it is the one item whose value grows with time live: waitlist sign-ups accumulate as evidence for STATION F and Arts et Métiers, and BRAND-BOOK §4 says the lexicon must be public before platforms adopt it. Recommendation: build it in parallel right after CI. Constraint: no public description of the shell-ID connector or the memory-to-geometry method before patent review. This changes the founder's build order, so it is the founder's call.
+3. ~~**Move the landing page earlier?**~~ **Resolved 2026-12-06:** the founder asked for it now, in Kit 06. Built as a wireframe; launch waits on the blockers under section 2.
 4. **Narrow the camera interface to stills only?** For the hardware architect: remove `frames` and `start()`/`stop()` from the public `CameraStream`, keeping DAT's shape inside the Phase B adapter only.
 5. **The first charter.** Which discipline and mentor carry the voice loop v1 and the first charter tests? Stage criteria are to be written with practitioners (tuning §8.2), so pick one with a practitioner available.
 6. **Stills consent.** What leaves the device, how long stills are kept, and how deletion works, before item 13 is built (tuning §13, CLAUDE.md §9).
@@ -108,3 +121,4 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | Date | Item | Note |
 |---|---|---|
 | 2026-12-06 | PDK port, `WebArtifact` | On `main` at `1f068bc`. Real-phone check is NOW 4 |
+| 2026-12-06 | Kit 06 (BRAND-BOOK v1.2 §7); landing page wireframe | Kits A to D built as components (`/dev/brand`); hero rebuilt to kit B; landing launch blocked (item 16) |

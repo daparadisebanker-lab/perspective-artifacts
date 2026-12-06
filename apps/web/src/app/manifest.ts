@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "Perspective",
     start_url: "/",
     display: "standalone",
-    background_color: "#f4efe6",
-    theme_color: "#f4efe6",
+    background_color: "#eee8dd",
+    theme_color: "#eee8dd",
     icons: [],
   };
 }

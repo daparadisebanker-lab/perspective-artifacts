@@ -1,16 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, DM_Mono, DM_Sans } from "next/font/google";
+import { DM_Mono, Hanken_Grotesk, Newsreader } from "next/font/google";
 import "./globals.css";
 
-const display = Cormorant_Garamond({
+// Kit 06 type: Newsreader (display, light and italic), Hanken Grotesk (interface and body),
+// DM Mono (specs, dates, labels). Newsreader is variable, with an optical-size axis.
+const display = Newsreader({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-cormorant-garamond",
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+  variable: "--font-newsreader",
 });
 
-const sans = DM_Sans({
+const sans = Hanken_Grotesk({
   subsets: ["latin"],
-  variable: "--font-dm-sans",
+  variable: "--font-hanken-grotesk",
 });
 
 const mono = DM_Mono({
@@ -21,11 +24,11 @@ const mono = DM_Mono({
 
 export const metadata: Metadata = {
   title: "Perspective Artifacts",
-  description: "One intelligent core, many selves.",
+  description: "A wearable system of discipline-specific minds. One intelligent core, many selves.",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f4efe6",
+  themeColor: "#eee8dd",
 };
 
 export default function RootLayout({
