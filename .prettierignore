@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+.next/
+node_modules/
+coverage/
+
+# Hand-authored project docs: keep their formatting as written
+CLAUDE.md
+.claude/
+docs/

@@ -6,4 +6,11 @@ This repository holds the software: the persona runtime, the voice loop, the har
 
 ## Getting started
 
-Commands will be recorded here once the pnpm workspace exists.
+Requires Node 22+ and pnpm 10.
+
+```bash
+pnpm install
+pnpm dev
+```
+
+All commands are listed in `CLAUDE.md` §2.

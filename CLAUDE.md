@@ -31,7 +31,7 @@ TECH-STACK still names Dutch bureaus and partners in places. That is stale geogr
 - **Voice:** streaming STT (Deepgram or Whisper-streaming) → Claude (streaming) → streaming TTS with one distinct voice per persona (ElevenLabs or equivalent)
 - **Configurator:** three.js, consuming the versioned parametric shell schema
 
-### Proposed layout (confirm or adjust on first session, then update this section)
+### Layout (in place since 2026-12-06)
 
 ```
 apps/web/                   Next.js PWA: the building, persona rooms, landing + waitlist, configurator
@@ -48,7 +48,21 @@ The PDK was first scaffolded in the old workspace at `02-validation/prototype/pa
 
 ### Commands
 
-Not yet defined. Once the workspace exists, record the real commands here (`pnpm dev`, `pnpm test`, `pnpm lint`, `pnpm typecheck`, `supabase db reset`, the charter test suite).
+Node 22+ (`.nvmrc`), pnpm 10. Run from the repo root:
+
+| Command | What it does |
+|---|---|
+| `pnpm install` | Install all workspace dependencies |
+| `pnpm dev` | Run the web app (`apps/web`) in development |
+| `pnpm build` | Production build of every package that has one |
+| `pnpm lint` | ESLint (`apps/web`) |
+| `pnpm typecheck` | `tsc --noEmit` in every package |
+| `pnpm test` | Vitest in every package |
+| `pnpm format` / `pnpm format:check` | Prettier write / check |
+
+Workspace packages are named `@perspective/<folder>` and ship TypeScript source; `apps/web` compiles them via `transpilePackages`.
+
+Not yet defined: `supabase db reset` (needs `supabase init` once the Supabase project is chosen) and the charter test suite.
 
 ---
 

@@ -1,0 +1,17 @@
+{
+  "name": "@perspective/voice-loop",
+  "version": "0.0.0",
+  "private": true,
+  "description": "STT to Claude to TTS pipeline, barge-in, earcons, latency metrics.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@perspective/artifact-core": "workspace:*"
+  }
+}

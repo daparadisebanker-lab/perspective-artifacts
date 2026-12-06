@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/*
+ * Design system (CLAUDE.md §8): warm paper tones, documentary precision,
+ * no gradients. Provisional values until docs/BRAND-BOOK.md is in the repo.
+ */
+@theme inline {
+  --color-paper: #f4efe6;
+  --color-paper-deep: #ebe3d6;
+  --color-rule: #d8cfc0;
+  --color-ink: #1f1b16;
+  --color-ink-soft: #5b5248;
+
+  --font-display: var(--font-cormorant-garamond);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-dm-mono);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}

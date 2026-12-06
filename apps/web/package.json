@@ -1,0 +1,31 @@
+{
+  "name": "@perspective/web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The building: the companion PWA, persona rooms, landing + waitlist, configurator.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@perspective/artifact-core": "workspace:*",
+    "@perspective/persona-runtime": "workspace:*",
+    "@perspective/voice-loop": "workspace:*",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
