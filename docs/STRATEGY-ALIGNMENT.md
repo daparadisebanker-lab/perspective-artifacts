@@ -153,6 +153,6 @@ One deck, two running orders. The evidence register (BRAND-BOOK §9) holds in bo
 
 ## 5. Open decisions (the founder's)
 
-1. **Stage names and count.** The tuning doc has three working names: apprentice, journeyman, master. The ritual system has four: Begin, Pattern, Depth, Authorship. The Culture Map warns that "master" grates in egalitarian markets (NL, UK, US). Kit D's marks currently draw three.
-2. **The myth.** Two finalists: the living atelier and the lover's practice; "the amateur's atelier" is the proposed fusion and the most portable. Build-now items work for both: stage shells, ritual opening and close, workshop fittings, the refusal list.
-3. **Tier naming.** The business deck's top tier is called "Atelier", which is also Kit 06's name. Parked with pricing.
+1. **Stage names: decided 2026-12-07.** Four stages: Begin, Pattern, Depth, Authorship. Plain words, no rank, so they hold in egalitarian markets; the temple marks step from square to circle in four.
+2. **The myth.** See `docs/BRAND-MYTH-ANALYSIS.md`. Two finalists: the living atelier and the lover's practice; "the amateur's atelier" is the proposed fusion and the most portable. Build-now items work for both: stage shells, ritual opening and close, workshop fittings, the refusal list.
+3. **Tier naming: decided 2026-12-07.** The "Atelier" collision with Kit 06 is fine; the name is kept as a brand reference.

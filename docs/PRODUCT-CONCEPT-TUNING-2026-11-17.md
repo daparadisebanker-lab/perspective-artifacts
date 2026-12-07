@@ -53,7 +53,7 @@ The mapping is one-way. Nothing about what the user said or made can be read bac
 
 ## 4. Tuning 2: stages, one event with three effects
 
-**Change:** each practice has stages, in the guild sense (working names: apprentice, journeyman, master; final names are the founder's to choose). The dossier already has "maturity calibration" and "your mentor deepened". This makes them one visible mechanism.
+**Change:** each practice has stages, in the guild sense (working names: apprentice, journeyman, master; *decided 2026-12-07: four stages, Begin, Pattern, Depth, Authorship*). The dossier already has "maturity calibration" and "your mentor deepened". This makes them one visible mechanism.
 
 A stage transition does three things at once:
 1. **Charter:** the mentor's pedagogy shifts (less instruction, harder critique, more silence).
@@ -203,7 +203,7 @@ The founder answered "yes to all" to the seven decisions as recommended.
 | # | Decision | Outcome |
 |---|---|---|
 | 1 | The living shell; only texture and the inner mark change | Ratified |
-| 2 | Stages (mechanism) | Ratified; names remain working names |
+| 2 | Stages (mechanism) | Ratified. Names decided 2026-12-07: four stages, Begin, Pattern, Depth, Authorship, replacing the three working names |
 | 3 | The key in the Phase 2 pilot, key-versus-screen split | Ratified |
 | 4 | Camera: stills only, "glance, not gaze" | Ratified as working direction; final hardware call after Phase B data |
 | 5 | Persona tint as default lens, clear as free alternative | Ratified, subject to optical-partner confirmation |

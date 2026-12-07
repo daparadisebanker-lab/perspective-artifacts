@@ -19,6 +19,7 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 | `docs/DESIGN-SYSTEM.md` | How Kit 06 is built in code: tokens, components, contrast, the rules for new screens |
 | `docs/PARAMETRIC-DOCTRINE.md` | One grammar for charters and shells: the parametric model the configurator consumes (§6 amended by the tuning doc) |
 | `docs/STRATEGY-ALIGNMENT.md` | How Blue Ocean (what we build and refuse) and the Culture Map (how the mentor behaves per person) steer screens, features and pitches |
+| `docs/BRAND-MYTH-ANALYSIS.md` | The two brand myths compared (living atelier, lover's practice); the recommended fusion and how to test it. Open for the founder |
 | `docs/PHASES.md` | One phase vocabulary (A / B / C / Launch), the shareable proof each phase must produce, the model plan by phase |
 | `docs/reference/2026-11-22/` | Ten reference PDFs (22 Nov 2026) and their index. Reference, not contract: everything above wins. Pricing and validation hypotheses in them are parked |
 | `docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md` | Pilot design behind the telemetry in §6 and the stills consent note. Written for Amsterdam; method current, geography being re-based to Paris |
@@ -94,7 +95,7 @@ A persona is a bound stack, never "a chatbot with a prompt":
 - **Voice:** a distinct, stable TTS voice
 - **Creativity dial:** maps to **real sampling parameters** plus prompt framing. Never cosmetic.
 - **State machine:** active → resting → gestating → salon. The activation ritual and the close are state transitions with side effects.
-- **Stages** (working names: apprentice, journeyman, master): the mentor judges and earns a transition, never on a timer and never for payment. A transition shifts the charter's pedagogy, the activation register, and unlocks a shell reprint.
+- **Stages** (four, chosen by the founder 2026-12-07: **Begin, Pattern, Depth, Authorship**; code ids `begin`, `pattern`, `depth`, `authorship`): the mentor judges and earns a transition, never on a timer and never for payment. A transition shifts the charter's pedagogy, the activation register, and unlocks a shell reprint.
 - **Rest mode:** a scheduled synthesis over the day's ledger plus loops handed off at close. It yields *questions and provocations*, never finished work.
 - **The Salon:** sealed per-persona summaries, a mediator agent, and a dated transcript artifact. Top tier only, rate-limited by tier, not cost.
 - **Model upgrades are deliberate, announced events** ("your mentor deepened"), never silent.

@@ -8,7 +8,7 @@ import { PERSONAS } from "@/components/brand/personas";
 import { Scaled } from "@/components/brand/scaled";
 import { Seal } from "@/components/brand/seal";
 import { Stamp } from "@/components/brand/stamp";
-import { MakerTemple, PersonaTemple, StageMark } from "@/components/brand/temple";
+import { MakerTemple, PersonaTemple, StageMark, STAGES } from "@/components/brand/temple";
 import { Wordmark } from "@/components/brand/wordmark";
 import { devPagesEnabled } from "@/lib/dev-pages";
 
@@ -94,13 +94,13 @@ export default function BrandSpecimens() {
           <span className="label text-muted">
             Right temple · the persona · re-cut at each reprint
           </span>
-          <PersonaTemple persona={PERSONAS.writer} stage="journeyman" salons={3} struck="09.2027" />
+          <PersonaTemple persona={PERSONAS.writer} stage="pattern" salons={3} struck="09.2027" />
         </div>
         <div className="flex items-center gap-6">
           <span className="label text-muted">Stage marks</span>
-          <StageMark numeral="III" stage="apprentice" />
-          <StageMark numeral="III" stage="journeyman" />
-          <StageMark numeral="III" stage="master" />
+          {STAGES.map((stage) => (
+            <StageMark key={stage} numeral="III" stage={stage} />
+          ))}
         </div>
       </Section>
 

@@ -1,16 +1,20 @@
 import type { Persona } from "./personas";
 
 /**
- * Stages soften the frame of the numeral: square for apprentice, rounded for
- * journeyman, a circle for master. Earned, never bought. Stage names are
- * working names (BACKLOG open question 7).
+ * Stages soften the frame of the numeral, one step per stage: square for
+ * Begin, a slight radius for Pattern, a deep radius for Depth, a circle for
+ * Authorship. Earned, never bought. Chosen by the founder on 2026-12-07
+ * (Product and Ritual System, p.10).
  */
-export type Stage = "apprentice" | "journeyman" | "master";
+export type Stage = "begin" | "pattern" | "depth" | "authorship";
+
+export const STAGES: readonly Stage[] = ["begin", "pattern", "depth", "authorship"];
 
 const STAGE_SHAPE: Record<Stage, string> = {
-  apprentice: "rounded-none",
-  journeyman: "rounded-[10px]",
-  master: "rounded-full",
+  begin: "rounded-none",
+  pattern: "rounded-[6px]",
+  depth: "rounded-[14px]",
+  authorship: "rounded-full",
 };
 
 export function StageMark({

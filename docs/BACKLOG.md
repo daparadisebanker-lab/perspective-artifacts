@@ -120,7 +120,7 @@ Scored with the `engineering:tech-debt` method: priority = (impact + risk) × (6
 4. **Narrow the camera interface to stills only?** For the hardware architect: remove `frames` and `start()`/`stop()` from the public `CameraStream`, keeping DAT's shape inside the Phase B adapter only.
 5. **The first charter.** Which discipline and mentor carry the voice loop v1 and the first charter tests? Stage criteria are to be written with practitioners (tuning §8.2), so pick one with a practitioner available.
 6. **Stills consent.** What leaves the device, how long stills are kept, and how deletion works, before item 13 is built (tuning §13, CLAUDE.md §9).
-7. **Final stage names.** Not blocking; working names are fine in code.
+7. **Final stage names.** **Decided 2026-12-07:** four stages, Begin, Pattern, Depth, Authorship (Product and Ritual System p.10). In code since the same day.
 
 ## 5. Success criteria for Phase A
 
@@ -144,3 +144,4 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | 2026-12-07 | NOW 1 CI, NOW 2 lint `packages/` | GitHub Actions on every push to `main` and `claude/**` and every PR. Typed ESLint for the packages; `no-floating-promises` is an error |
 | 2026-12-07 | NOW 3 barge-in test | Fails if `interrupt()` does not flush the queue (checked by breaking it). `MockArtifact.speakers` exposes the queue |
 | 2026-12-07 | Strategy set filed | Ten PDFs in `docs/reference/2026-11-22/`; STRATEGY-ALIGNMENT, PHASES and VISA-OPTIONS drafted; items 19–22 added. Pricing and validation hypotheses parked by the founder |
+| 2026-12-07 | Stages renamed; myth analysis | Four stages Begin, Pattern, Depth, Authorship in code and docs (stage marks step square → circle in four). "Atelier" kept as tier and brand reference. BRAND-MYTH-ANALYSIS drafted |

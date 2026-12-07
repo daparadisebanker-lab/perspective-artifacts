@@ -23,7 +23,7 @@ export interface MockFloor {
 export const MOCK_FLOORS: readonly MockFloor[] = [
   {
     persona: "writer",
-    stage: "journeyman",
+    stage: "pattern",
     lit: true,
     lastSession: "last night",
     question:
@@ -36,7 +36,7 @@ export const MOCK_FLOORS: readonly MockFloor[] = [
   },
   {
     persona: "businessman",
-    stage: "apprentice",
+    stage: "begin",
     lit: false,
     lastSession: "on 24.11",
     question:
@@ -49,7 +49,7 @@ export const MOCK_FLOORS: readonly MockFloor[] = [
   },
   {
     persona: "artist",
-    stage: "apprentice",
+    stage: "begin",
     lit: true,
     lastSession: "two days ago",
     question:
