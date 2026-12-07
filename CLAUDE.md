@@ -3,7 +3,7 @@
 > One line: **a wearable system of discipline-specific AI minds — one intelligent core, many selves.**
 > Thesis: **mentor the process, not pilot the body.** The personas accompany the work; they never make it.
 
-This repo builds the software: the persona runtime, the voice loop, the hardware-abstraction layer (PDK), and "the building" (the companion PWA). Venture, visa and finance work lives in the claude.ai Project, not here.
+This repo builds the software: the persona runtime, the voice loop, the hardware-abstraction layer (PDK), and "the building" (the companion PWA). Venture, visa and finance work lives in the claude.ai Project, not here; the one exception is `docs/VISA-OPTIONS.md`, the founder's comparison of visa routes against the build proofs.
 
 **Company base:** Paris (replaced Amsterdam, Nov 2026). Market order: EU → London/UK → US. Currency in code and models: **EUR**.
 
@@ -18,6 +18,9 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 | `docs/BRAND-BOOK.md` (v1.2) | Lexicon, two registers, wording rules, the working visual identity (§7, Kit 06) |
 | `docs/DESIGN-SYSTEM.md` | How Kit 06 is built in code: tokens, components, contrast, the rules for new screens |
 | `docs/PARAMETRIC-DOCTRINE.md` | One grammar for charters and shells: the parametric model the configurator consumes (§6 amended by the tuning doc) |
+| `docs/STRATEGY-ALIGNMENT.md` | How Blue Ocean (what we build and refuse) and the Culture Map (how the mentor behaves per person) steer screens, features and pitches |
+| `docs/PHASES.md` | One phase vocabulary (A / B / C / Launch), the shareable proof each phase must produce, the model plan by phase |
+| `docs/reference/2026-11-22/` | Ten reference PDFs (22 Nov 2026) and their index. Reference, not contract: everything above wins. Pricing and validation hypotheses in them are parked |
 | `docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md` | Pilot design behind the telemetry in §6 and the stills consent note. Written for Amsterdam; method current, geography being re-based to Paris |
 
 If `docs/` is missing these files, ask Muaaz to copy them in from the Project. Do not reconstruct them from memory.

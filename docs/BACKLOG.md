@@ -67,6 +67,22 @@ Telemetry (9) sits before the pilot features on purpose: the pilot's only output
 
 Core items are 13 of 18 (72%), above the product-owner skill's 40% guideline. That reflects Phase A's purpose: the build order in CLAUDE.md §6 is the minimum the pilot needs, and only items 14 to 18 can slip without invalidating the pilot.
 
+### Added 2026-12-07 from the strategy set (STRATEGY-ALIGNMENT, PHASES)
+
+| # | Item | Ring | Size | Depends on | Done when |
+|---|---|---|---|---|---|
+| 19 | **Cut the A1 film**: the threshold working end to end, one persona, about 2 minutes. The shareable proof for investors, juries and the visa file (PHASES §2, VISA-OPTIONS §1) | Core | S | 6, 8, 10–12 working once | A film exists and is in the share kit; recut when the product moves |
+| 20 | **ADR: session states in three layers** (transport in the PDK, turns with tokens, persona across days); the cloud can never move QUIET → SPEAKING | Core | S | — | ADR in `docs/adr/`; backlog 10 builds against it; fuzz test planned |
+| 21 | **ADR: the five mentor dials** (directness, argument, teaching order, explicitness, pace), their bands and limits; never inferred from nationality, name or language | Important | S | 8 | ADR in `docs/adr/`; charter schema has the dials; a charter test asserts no inference |
+| 22 | **Threshold wireframe: name the intent** ("Today I want to…") at activation, and let the close ask about it | Important | S | — | Step added to `/threshold/[persona]`; the close refers to the intent |
+
+Notes for existing items:
+
+- **5** uses the per-hop latency budget and the EU-residency criteria in PHASES §4.
+- **6 and 14** need a model-route decision before real users: Anthropic API for development, an EU-region route for the pilot (PHASES §4).
+- **9** starts from the content-free event schema in PHASES §4, plus a returns-after-a-gap measure.
+- **10** waits for 20.
+
 ### PARKED (with revisit triggers)
 
 | Item | Revisit when |
@@ -127,3 +143,4 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | 2026-12-07 | Persona room wireframe | `/floor/[persona]`: what rest mode left, threads, the practice ledger, still deletion |
 | 2026-12-07 | NOW 1 CI, NOW 2 lint `packages/` | GitHub Actions on every push to `main` and `claude/**` and every PR. Typed ESLint for the packages; `no-floating-promises` is an error |
 | 2026-12-07 | NOW 3 barge-in test | Fails if `interrupt()` does not flush the queue (checked by breaking it). `MockArtifact.speakers` exposes the queue |
+| 2026-12-07 | Strategy set filed | Ten PDFs in `docs/reference/2026-11-22/`; STRATEGY-ALIGNMENT, PHASES and VISA-OPTIONS drafted; items 19–22 added. Pricing and validation hypotheses parked by the founder |
