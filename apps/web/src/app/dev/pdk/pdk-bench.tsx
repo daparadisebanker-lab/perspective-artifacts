@@ -156,7 +156,7 @@ export function PdkBench() {
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col gap-6 px-6 py-10 font-sans">
       <header className="flex flex-col gap-1">
         <h1 className="font-display text-4xl font-light">PDK bench</h1>
-        <p className="text-muted text-sm">Development only. WebArtifact on this device.</p>
+        <p className="text-muted text-sm">Not the product. WebArtifact on this device.</p>
       </header>
 
       <section className="flex flex-wrap gap-2">

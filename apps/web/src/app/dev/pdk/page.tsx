@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { devPagesEnabled } from "@/lib/dev-pages";
+
 import { PdkBench } from "./pdk-bench";
 
 export const metadata: Metadata = {
@@ -12,11 +14,10 @@ export const metadata: Metadata = {
  * Development bench for the PDK on a real phone: session, microphone,
  * speaker and stills through WebArtifact. Not part of the product.
  *
- * Served by `next dev`, and by a production build only when
- * ENABLE_PDK_BENCH=1 (set it on a Vercel preview to test on phones, which
- * need HTTPS). Never set it in production.
+ * Served everywhere, so a phone can reach it over HTTPS on the Vercel
+ * deployment; hidden with the other dev pages (lib/dev-pages.ts).
  */
 export default function PdkBenchPage() {
-  if (process.env.NODE_ENV === "production" && process.env.ENABLE_PDK_BENCH !== "1") notFound();
+  if (!devPagesEnabled()) notFound();
   return <PdkBench />;
 }

@@ -7,7 +7,7 @@ import { StageMark } from "@/components/brand/temple";
 import { Wordmark } from "@/components/brand/wordmark";
 import { MOCK_FLOORS } from "@/components/building/mock";
 import { WireframeNote } from "@/components/building/wireframe-note";
-import { wireframesEnabled } from "@/lib/wireframes";
+import { devPagesEnabled } from "@/lib/dev-pages";
 
 export const metadata: Metadata = {
   title: "The building",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
  * appears only once a mind is put on, at the threshold.
  */
 export default function BuildingPage() {
-  if (!wireframesEnabled()) notFound();
+  if (!devPagesEnabled()) notFound();
   const floors = MOCK_FLOORS;
   const waiting = floors.find((floor) => floor.lit);
 

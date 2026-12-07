@@ -50,7 +50,7 @@ Italic carries the turn of a sentence ("you put on *the third frame*"). Specs, d
 
 ## Elements
 
-Components live in `apps/web/src/components/brand/` and are shown together at `/dev/brand` (development only). Reference artboards: `docs/brand/kit-a-…` to `kit-d-…`.
+Components live in `apps/web/src/components/brand/` and are shown together at `/dev/brand` (hidden with `HIDE_DEV_PAGES=1`). Reference artboards: `docs/brand/kit-a-…` to `kit-d-…`.
 
 - **Wordmark** (kit A, `Wordmark`): stacked is the primary, Newsreader 400 "Perspective" over 300 italic "Artifacts", leading 1.0, lines left-aligned. `variant="horizontal"` is one line, roman then italic, for navigation and footers (at least 120 px wide). Ink on light, ivory on dark, ink on any tint. Clear space: the height of the "P". Never in a tint, outlined, shadowed or centred.
 - **The seal** (kit A, `Seal`): oxblood circle, "P·A" in Newsreader 300 italic ivory. The large seal takes an inner ring (`ring`, `#C98E87`, inset about 5.5%). Once per page; it closes letters, the box and the session.
@@ -77,7 +77,7 @@ Motion follows BRAND-BOOK §7: slow, physical, one idea at a time, nothing bounc
 
 ## Screens (wireframes)
 
-Mock data, served by `next dev` and by a production build only with `ENABLE_WIREFRAMES=1` (previews, never production).
+Mock data. Served everywhere, production included, until `HIDE_DEV_PAGES=1` is set before launch (`apps/web/src/lib/dev-pages.ts`).
 
 - **The building** (`/building`): the companion app's home, frame off, so bone and ink only. Floors top first, each with its stage mark (the floor numeral in the stage's frame), the persona's name, Lit or Dim, and the gestated question in italic when one is waiting. A dim floor is set in `muted`; nothing counts, nothing times. Each floor opens its room; touching its key goes straight to its threshold.
 - **A persona's room** (`/floor/[persona]`): reached from the building. Frame off, so bone and ink. What rest mode left this morning (the gestated question in italic, a provocation beside a stone rule), "Open the threshold", the threads that run through the practice, the practice ledger (date, kind, one line; never transcripts), and the stage, judged by the mentor and never shown as progress. A still in the ledger shows that it is kept on this floor only, with "Delete this still" in oxblood (not wired in the wireframe).

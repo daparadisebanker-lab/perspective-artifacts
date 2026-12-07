@@ -97,8 +97,8 @@ Artifacts.register(new WebArtifact()); // at app boot, in the browser
 
 The browser layer is `createBrowserPlatform()` behind the `WebPlatform` interface, which the tests
 replace with a fake. Check it in a real browser with the development bench at `/dev/pdk` in
-`apps/web`: `pnpm dev` serves it on localhost. Phones need HTTPS, so test them on a Vercel preview
-deployment with `ENABLE_PDK_BENCH=1` set for previews (never for production).
+`apps/web`: `pnpm dev` serves it on localhost. Phones need HTTPS, so test them on the Vercel
+deployment (perspective-artifacts.vercel.app/dev/pdk) until `HIDE_DEV_PAGES=1` hides it before launch.
 
 Open questions for the voice loop:
 

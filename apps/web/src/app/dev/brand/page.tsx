@@ -10,6 +10,7 @@ import { Seal } from "@/components/brand/seal";
 import { Stamp } from "@/components/brand/stamp";
 import { MakerTemple, PersonaTemple, StageMark } from "@/components/brand/temple";
 import { Wordmark } from "@/components/brand/wordmark";
+import { devPagesEnabled } from "@/lib/dev-pages";
 
 export const metadata: Metadata = {
   title: "Brand specimens",
@@ -19,10 +20,11 @@ export const metadata: Metadata = {
 /**
  * Brand specimens (kits A, C, D), drawn with the same components the product
  * uses. A specimen sheet, not a page of the product: the one-seal rule and
- * the one-tint rule apply to product pages, not to this sheet. Development only.
+ * the one-tint rule apply to product pages, not to this sheet. Not the product:
+ * hidden with the other dev pages (lib/dev-pages.ts).
  */
 export default function BrandSpecimens() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (!devPagesEnabled()) notFound();
   return (
     <main className="bg-bone text-ink mx-auto flex max-w-[1200px] flex-col gap-16 px-6 py-12 md:px-[72px]">
       <div className="border-ink label grid grid-cols-2 gap-6 border-t-2 pt-3 md:grid-cols-4">

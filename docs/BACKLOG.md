@@ -23,7 +23,7 @@ Rings: **Core** (Phase A fails without it), **Important** (the pilot is signific
 | 1 | **Done 2026-12-07.** **CI on GitHub Actions**: install, typecheck, lint, test, build, format check on every push and PR | Core | S | Every gate and the charter test suite assume it; regressions currently ship silently | A failing test blocks the PR; `main` shows a green check | `code-review` |
 | 2 | **Done 2026-12-07.** **Lint `packages/`** (ESLint for the three packages, same rules as `apps/web`) | Core | S | The PDK, runtime and voice loop are the core IP and are not linted | `pnpm lint` covers all four projects in CI | `code-review` |
 | 3 | **Done 2026-12-07.** **Fix the barge-in test**: assert the queue is flushed, not only that the speaker keeps streaming | Core | S | Barge-in is required from v1 (§5); the voice loop will lean on this contract | The mock's flush is asserted; the test fails if `interrupt()` does nothing | `code-review` |
-| 4 | **Real-phone check of `WebArtifact`** on an iPhone and an Android phone via a Vercel preview with `ENABLE_PDK_BENCH=1` | Core | S | Desktop Chromium is not a phone. iOS audio unlock, mic interruptions and echo cancellation only show on devices | Mic, tone, interrupt and still work on both; echo tested with speaker and earbuds; findings filed in the PDK README | `engineering:deploy-checklist` |
+| 4 | **Real-phone check of `WebArtifact`** on an iPhone and an Android phone at `/dev/pdk` on the Vercel deployment | Core | S | Desktop Chromium is not a phone. iOS audio unlock, mic interruptions and echo cancellation only show on devices | Mic, tone, interrupt and still work on both; echo tested with speaker and earbuds; findings filed in the PDK README | `engineering:deploy-checklist` |
 | 5 | **ADR: speech providers** (STT: Deepgram or streaming Whisper; TTS: ElevenLabs or equivalent) and the voice-loop latency budget per hop | Core | S | The voice loop cannot start without it, and the choice drives cost (TTS is 58% of the voice cost per FINANCIAL-MODEL-V1) | `docs/adr/0001-speech-providers.md` records choice, alternatives, EUR cost per conversational minute, EU data residency, and the p95 budget per hop | `engineering:system-design`, `engineering:architecture` |
 
 ### NEXT
@@ -62,7 +62,8 @@ Telemetry (9) sits before the pilot features on purpose: the pilot's only output
 - **Patent check:** confirm before launch that nothing on the page describes the shell-ID connector or the memory-to-geometry method (tuning §13).
 - **"Designed in Paris":** kit B puts it in the hero strip and the footer carries it too. BRAND-BOOK §8 allows it "once the base is real": confirm before launch.
 - **BRAND-BOOK §8:** still describes a near-black hero; kit B made it bone. The brand book's owner updates §8.
-- **Domain** and a Vercel production project.
+- **Domain.** The Vercel project exists (2026-12-07): perspective-artifacts.vercel.app.
+- **Hide the dev pages:** set `HIDE_DEV_PAGES=1` in production, so the wireframes, `/dev/brand` and `/dev/pdk` answer "not found". They are public until then, by the founder's choice (2026-12-07).
 
 Core items are 13 of 18 (72%), above the product-owner skill's 40% guideline. That reflects Phase A's purpose: the build order in CLAUDE.md §6 is the minimum the pilot needs, and only items 14 to 18 can slip without invalidating the pilot.
 
@@ -122,7 +123,7 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 |---|---|---|
 | 2026-12-06 | PDK port, `WebArtifact` | On `main` at `1f068bc`. Real-phone check is NOW 4 |
 | 2026-12-06 | Kit 06 (BRAND-BOOK v1.2 §7); landing page wireframe | Kits A to D built as components (`/dev/brand`); hero rebuilt to kit B; landing launch blocked (item 16) |
-| 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, gated by `ENABLE_WIREFRAMES` |
+| 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, hidden with `HIDE_DEV_PAGES=1` |
 | 2026-12-07 | Persona room wireframe | `/floor/[persona]`: what rest mode left, threads, the practice ledger, still deletion |
 | 2026-12-07 | NOW 1 CI, NOW 2 lint `packages/` | GitHub Actions on every push to `main` and `claude/**` and every PR. Typed ESLint for the packages; `no-floating-promises` is an error |
 | 2026-12-07 | NOW 3 barge-in test | Fails if `interrupt()` does not flush the queue (checked by breaking it). `MockArtifact.speakers` exposes the queue |

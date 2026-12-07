@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { findFloor, MOCK_FLOORS } from "@/components/building/mock";
 import { ThresholdFlow } from "@/components/building/threshold-flow";
-import { wireframesEnabled } from "@/lib/wireframes";
+import { devPagesEnabled } from "@/lib/dev-pages";
 
 export const metadata: Metadata = {
   title: "The threshold",
@@ -19,7 +19,7 @@ export function generateStaticParams() {
  * threshold, in session, the close. One floor's session, end to end.
  */
 export default async function ThresholdPage({ params }: { params: Promise<{ persona: string }> }) {
-  if (!wireframesEnabled()) notFound();
+  if (!devPagesEnabled()) notFound();
   const { persona } = await params;
   const floor = findFloor(persona);
   if (!floor) notFound();

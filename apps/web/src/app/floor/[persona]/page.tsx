@@ -6,7 +6,7 @@ import { StageMark } from "@/components/brand/temple";
 import { findFloor, MOCK_FLOORS } from "@/components/building/mock";
 import { MOCK_ROOMS } from "@/components/building/room-mock";
 import { WireframeNote } from "@/components/building/wireframe-note";
-import { wireframesEnabled } from "@/lib/wireframes";
+import { devPagesEnabled } from "@/lib/dev-pages";
 
 export const metadata: Metadata = {
   title: "A floor",
@@ -24,7 +24,7 @@ export function generateStaticParams() {
  * deleted from here (PRODUCT-CONCEPT-TUNING §13).
  */
 export default async function FloorPage({ params }: { params: Promise<{ persona: string }> }) {
-  if (!wireframesEnabled()) notFound();
+  if (!devPagesEnabled()) notFound();
   const { persona } = await params;
   const floor = findFloor(persona);
   const room =
