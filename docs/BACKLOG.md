@@ -10,7 +10,7 @@
 
 Done: the pnpm workspace, the PDK (`Artifacts`, `DeviceSession`, capabilities, `MockArtifact`), and `WebArtifact`, tested against fakes and in desktop Chromium with simulated devices. That closes step 1 of the CLAUDE.md §6 build order, except for real-phone verification.
 
-Nothing else in Phase A exists yet. The repository has **no CI**: nothing runs the tests, typecheck or lint on push, although the review gates (CLAUDE.md §12) and the charter test suite (§7) both assume it does.
+Nothing else in Phase A exists yet. CI has run on GitHub Actions since 2026-12-07: install, format check, lint, typecheck, test and build run on every push and pull request.
 
 ## 2. Priority stack
 
@@ -20,9 +20,9 @@ Rings: **Core** (Phase A fails without it), **Important** (the pilot is signific
 
 | # | Item | Ring | Size | Why now | Done when | Gates |
 |---|---|---|---|---|---|---|
-| 1 | **CI on GitHub Actions**: install, typecheck, lint, test, build, format check on every push and PR | Core | S | Every gate and the charter test suite assume it; regressions currently ship silently | A failing test blocks the PR; `main` shows a green check | `code-review` |
-| 2 | **Lint `packages/`** (ESLint for the three packages, same rules as `apps/web`) | Core | S | The PDK, runtime and voice loop are the core IP and are not linted | `pnpm lint` covers all four projects in CI | `code-review` |
-| 3 | **Fix the barge-in test**: assert the queue is flushed, not only that the speaker keeps streaming | Core | S | Barge-in is required from v1 (§5); the voice loop will lean on this contract | The mock's flush is asserted; the test fails if `interrupt()` does nothing | `code-review` |
+| 1 | **Done 2026-12-07.** **CI on GitHub Actions**: install, typecheck, lint, test, build, format check on every push and PR | Core | S | Every gate and the charter test suite assume it; regressions currently ship silently | A failing test blocks the PR; `main` shows a green check | `code-review` |
+| 2 | **Done 2026-12-07.** **Lint `packages/`** (ESLint for the three packages, same rules as `apps/web`) | Core | S | The PDK, runtime and voice loop are the core IP and are not linted | `pnpm lint` covers all four projects in CI | `code-review` |
+| 3 | **Done 2026-12-07.** **Fix the barge-in test**: assert the queue is flushed, not only that the speaker keeps streaming | Core | S | Barge-in is required from v1 (§5); the voice loop will lean on this contract | The mock's flush is asserted; the test fails if `interrupt()` does nothing | `code-review` |
 | 4 | **Real-phone check of `WebArtifact`** on an iPhone and an Android phone via a Vercel preview with `ENABLE_PDK_BENCH=1` | Core | S | Desktop Chromium is not a phone. iOS audio unlock, mic interruptions and echo cancellation only show on devices | Mic, tone, interrupt and still work on both; echo tested with speaker and earbuds; findings filed in the PDK README | `engineering:deploy-checklist` |
 | 5 | **ADR: speech providers** (STT: Deepgram or streaming Whisper; TTS: ElevenLabs or equivalent) and the voice-loop latency budget per hop | Core | S | The voice loop cannot start without it, and the choice drives cost (TTS is 58% of the voice cost per FINANCIAL-MODEL-V1) | `docs/adr/0001-speech-providers.md` records choice, alternatives, EUR cost per conversational minute, EU data residency, and the p95 budget per hop | `engineering:system-design`, `engineering:architecture` |
 
@@ -84,10 +84,10 @@ Scored with the `engineering:tech-debt` method: priority = (impact + risk) × (6
 
 | Item | Type | I | R | E | Priority | Where it goes |
 |---|---|---|---|---|---|---|
-| No CI | Infrastructure | 5 | 5 | 1 | **50** | NOW 1 |
+| No CI | Infrastructure | 5 | 5 | 1 | **50** | Done 2026-12-07 |
 | Echo cancellation versus barge-in untested on phones | Test | 4 | 5 | 2 | **36** | NOW 4 |
-| Barge-in test does not assert the flush (`pdk.test.ts`) | Test | 2 | 4 | 1 | **30** | NOW 3 |
-| ESLint does not cover `packages/` | Infrastructure | 2 | 3 | 1 | **25** | NOW 2 |
+| Barge-in test does not assert the flush (`pdk.test.ts`) | Test | 2 | 4 | 1 | **30** | Done 2026-12-07 |
+| ESLint does not cover `packages/` | Infrastructure | 2 | 3 | 1 | **25** | Done 2026-12-07 |
 | `CameraStream.frames` still public; "glance, not gaze" enforced only by convention | Architecture | 2 | 4 | 2 | **24** | Decision first (open question 4), then a small change |
 | Stale model IDs in TECH-STACK (`claude-sonnet-5`, `claude-opus-4-8`) | Documentation | 1 | 3 | 1 | **20** | Fix in the Project's copy, then re-sync `docs/`; the code pins verified IDs regardless |
 | No PWA icons | Code | 2 | 2 | 1 | **20** | LATER 17 |
@@ -121,6 +121,8 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | Date | Item | Note |
 |---|---|---|
 | 2026-12-06 | PDK port, `WebArtifact` | On `main` at `1f068bc`. Real-phone check is NOW 4 |
-| 2026-12-07 | Persona room wireframe | On branch `claude/persona-room-wireframe` (built on the building and threshold branch), awaiting merge: `/floor/[persona]` with the ledger, threads and still deletion |
-| 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, gated by `ENABLE_WIREFRAMES` |
 | 2026-12-06 | Kit 06 (BRAND-BOOK v1.2 §7); landing page wireframe | Kits A to D built as components (`/dev/brand`); hero rebuilt to kit B; landing launch blocked (item 16) |
+| 2026-12-06 | Building view and threshold flow wireframes | Mock data; `/building` and `/threshold/[persona]`, gated by `ENABLE_WIREFRAMES` |
+| 2026-12-07 | Persona room wireframe | `/floor/[persona]`: what rest mode left, threads, the practice ledger, still deletion |
+| 2026-12-07 | NOW 1 CI, NOW 2 lint `packages/` | GitHub Actions on every push to `main` and `claude/**` and every PR. Typed ESLint for the packages; `no-floating-promises` is an error |
+| 2026-12-07 | NOW 3 barge-in test | Fails if `interrupt()` does not flush the queue (checked by breaking it). `MockArtifact.speakers` exposes the queue |
