@@ -68,7 +68,7 @@ Rules for this repo:
 
 ### Tagline and noncustomers
 
-- **Working tagline: "A master at your bench."** It is not adopted copy yet: BRAND-BOOK's lexicon still governs, and the myth is still open (§5).
+- **Tagline:** "A master at your bench" is retired (2026-12-07: no "master" language for now). The landing hero line is "AI that helps you make, and never makes it for you."
 - **Who we design first screens for:** tier-two noncustomers. These are people who refuse smart glasses *and* generative AI for the same reasons: surveillance, the gadget look, loss of authorship.
 - Every surface should answer those three fears without being asked:
   - **visible signals**, not hidden capture
@@ -154,5 +154,5 @@ One deck, two running orders. The evidence register (BRAND-BOOK §9) holds in bo
 ## 5. Open decisions (the founder's)
 
 1. **Stage names: decided 2026-12-07.** Four stages: Begin, Pattern, Depth, Authorship. Plain words, no rank, so they hold in egalitarian markets; the temple marks step from square to circle in four.
-2. **The myth.** See `docs/BRAND-MYTH-ANALYSIS.md`. Two finalists: the living atelier and the lover's practice; "the amateur's atelier" is the proposed fusion and the most portable. Build-now items work for both: stage shells, ritual opening and close, workshop fittings, the refusal list.
+2. **The myth: decided 2026-12-07.** The combined myth (atelier world, lover hero), see `docs/BRAND-MYTH-ANALYSIS.md`. Two finalists: the living atelier and the lover's practice; "the amateur's atelier" is the proposed fusion and the most portable. Build-now items work for both: stage shells, ritual opening and close, workshop fittings, the refusal list.
 3. **Tier naming: decided 2026-12-07.** The "Atelier" collision with Kit 06 is fine; the name is kept as a brand reference.

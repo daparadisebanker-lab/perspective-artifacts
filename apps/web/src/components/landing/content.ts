@@ -18,17 +18,6 @@ export const FLOORS = [
   { numeral: "I", name: "The artist" },
 ] as const;
 
-/**
- * Presence tiers (VENTURE-DOSSIER §5.1). Prices are the EUR working prices
- * used in validation; FINANCIAL-MODEL v2 confirms them with French VAT.
- * Pricing is the founder's decision (CLAUDE.md §11): do not change these here.
- */
-export const TIERS = [
-  { name: "Solo", rhythm: "A few sessions a week", minds: "One mind", price: "€12.99" },
-  { name: "Atelier", rhythm: "Daily practice", minds: "Up to three minds", price: "€19.99" },
-  { name: "The Salon", rhythm: "Live-in depth", minds: "Up to six minds", price: "€34.99" },
-] as const;
-
 export const LENS_OPTIONS = [
   { value: "tint", label: "The persona tint" },
   { value: "clear", label: "Clear" },

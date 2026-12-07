@@ -57,7 +57,7 @@ Telemetry (9) sits before the pilot features on purpose: the pilot's only output
 - **The waitlist store:** the form validates but keeps nothing until the Supabase project exists (item 7); it tells the visitor so.
 - **Privacy notice and consent wording:** needed before any email is stored (GDPR; the CNIL as lead authority).
 - **Telemetry:** the page must be instrumented from day one (item 9).
-- **Prices:** €12.99 / €19.99 / €34.99 are the dossier's EUR working prices; FINANCIAL-MODEL v2 confirms them with French VAT.
+- **Prices:** removed from the page on 2026-12-07 (pricing parked by the founder). BRAND-BOOK §8's section list, which includes priced tiers, is outdated for this page; the brand book's owner updates §8.
 - **Copy:** the brand book's own lines are used where it gives them; the rest are drafts for the founder and the copy gates (CLAUDE.md §12).
 - **Patent check:** confirm before launch that nothing on the page describes the shell-ID connector or the memory-to-geometry method (tuning §13).
 - **"Designed in Paris":** kit B puts it in the hero strip and the footer carries it too. BRAND-BOOK §8 allows it "once the base is real": confirm before launch.
@@ -145,3 +145,4 @@ and every one of those moments is recorded in the telemetry of item 9, ready for
 | 2026-12-07 | NOW 3 barge-in test | Fails if `interrupt()` does not flush the queue (checked by breaking it). `MockArtifact.speakers` exposes the queue |
 | 2026-12-07 | Strategy set filed | Ten PDFs in `docs/reference/2026-11-22/`; STRATEGY-ALIGNMENT, PHASES and VISA-OPTIONS drafted; items 19–22 added. Pricing and validation hypotheses parked by the founder |
 | 2026-12-07 | Stages renamed; myth analysis | Four stages Begin, Pattern, Depth, Authorship in code and docs (stage marks step square → circle in four). "Atelier" kept as tier and brand reference. BRAND-MYTH-ANALYSIS drafted |
+| 2026-12-07 | Landing page rebuilt; document set outlined | Combined myth adopted. The page now says what the company makes first: what it is, a session, separate minds, four stages, what we will not build, the shells, who it is for, where we are. Prices removed. DOCUMENT-SET outlines the outgoing documents and packs |

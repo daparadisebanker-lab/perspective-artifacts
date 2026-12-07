@@ -19,7 +19,8 @@ This repo builds the software: the persona runtime, the voice loop, the hardware
 | `docs/DESIGN-SYSTEM.md` | How Kit 06 is built in code: tokens, components, contrast, the rules for new screens |
 | `docs/PARAMETRIC-DOCTRINE.md` | One grammar for charters and shells: the parametric model the configurator consumes (§6 amended by the tuning doc) |
 | `docs/STRATEGY-ALIGNMENT.md` | How Blue Ocean (what we build and refuse) and the Culture Map (how the mentor behaves per person) steer screens, features and pitches |
-| `docs/BRAND-MYTH-ANALYSIS.md` | The two brand myths compared (living atelier, lover's practice); the recommended fusion and how to test it. Open for the founder |
+| `docs/BRAND-MYTH-ANALYSIS.md` | The two brand myths compared. **Adopted 2026-12-07:** the atelier is the world, the person who makes for love is the hero; no "master" language for now |
+| `docs/DOCUMENT-SET.md` | Every document we send out (informational, strategy, technology, evidence, brand, administrative, exchange), the packs per audience and the house rules |
 | `docs/PHASES.md` | One phase vocabulary (A / B / C / Launch), the shareable proof each phase must produce, the model plan by phase |
 | `docs/reference/2026-11-22/` | Ten reference PDFs (22 Nov 2026) and their index. Reference, not contract: everything above wins. Pricing and validation hypotheses in them are parked |
 | `docs/LAUNCH-MARKET-FIT-VALIDATION-PLAN.md` | Pilot design behind the telemetry in §6 and the stills consent note. Written for Amsterdam; method current, geography being re-based to Paris |

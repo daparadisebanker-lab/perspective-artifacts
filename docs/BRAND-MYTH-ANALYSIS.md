@@ -1,6 +1,8 @@
 # Brand myth analysis: the living atelier vs the lover's practice
 
-*Drafted 2026-12-07 for the founder's decision. Sources: Cultural Branding Possibilities (Holt's method, pp.4–16), Culture Map (pp.8, 10, 12), Audience Strategy (archetypes), Blue Ocean (ERRC, tipping point), and the repo as it stands (Kit 06, the four stages, the build). Pricing is left out, as asked.*
+*Drafted 2026-12-07. **Decided the same day: the founder adopted the combined myth (atelier as the world, the lover as the hero), with no "master" language for now; the job of every surface is to say plainly what the startup is.***
+
+*Original note: drafted for the founder's decision. Sources: Cultural Branding Possibilities (Holt's method, pp.4–16), Culture Map (pp.8, 10, 12), Audience Strategy (archetypes), Blue Ocean (ERRC, tipping point), and the repo as it stands (Kit 06, the four stages, the build). Pricing is left out, as asked.*
 
 ## The two finalists in one line each
 
@@ -100,8 +102,8 @@ Following Holt p.15, without the parked hypotheses:
 3. **Read results by culture:** Paris against at least one applications-first group, or Paris will over-weight the atelier (Culture Map p.10).
 4. **The signal that matters:** people retell the story unprompted and place themselves in it. Praise for the aesthetics alone does not count.
 
-## 5. Open for the founder
+## 5. Decisions (2026-12-07)
 
-1. Adopt the fusion as the working myth, or hold both open until the films are tested?
-2. The working tagline: "A master at your bench" (A) or a fusion line such as "Mastery, passed on to those who make for love"? Both are drafts for the copy gates (CLAUDE.md §12).
-3. When the first persona author signs, A's authority becomes real. Until then, should public copy name masters at all?
+1. **The combined myth is adopted** as the working story, for the landing page and for every document sent out (`docs/DOCUMENT-SET.md`).
+2. **No "master" for now**, as a rank or in a tagline. Lead with what the startup is about. The landing hero reads "AI that helps you make, and never makes it for you."
+3. Named persona authors are introduced when they sign, as people who shaped a mentor, not as masters.

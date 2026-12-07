@@ -1,129 +1,190 @@
+import type { ReactNode } from "react";
+
 import { Seal } from "@/components/brand/seal";
+import { STAGES, StageMark } from "@/components/brand/temple";
 import { Wordmark } from "@/components/brand/wordmark";
 import { Building } from "@/components/landing/building";
-import { PAGE_PERSONA, TIERS } from "@/components/landing/content";
+import { PAGE_PERSONA } from "@/components/landing/content";
 import { Floor } from "@/components/landing/floor";
 import { Photograph } from "@/components/landing/photograph";
 import { ShellTag } from "@/components/landing/shell-tag";
 import { WaitlistForm } from "@/components/landing/waitlist-form";
 
 /**
- * The landing page: BRAND-BOOK §8, one vertical scroll that climbs the
- * building, one floor per section, in the Kit 06 system (docs/DESIGN-SYSTEM.md).
+ * The landing page: one vertical scroll that climbs the building, one floor
+ * per section, in the Kit 06 system (docs/DESIGN-SYSTEM.md).
  *
- * Copy is the brand book's own lines where it gives them; new lines are drafts
- * for the copy gates in CLAUDE.md §12. Nothing here may describe the shell-ID
- * connector or the memory-to-geometry method before patent review.
+ * Story (docs/BRAND-MYTH-ANALYSIS.md, adopted 2026-12-07): the atelier is the
+ * world, the person who makes for love is the hero. The page says plainly what
+ * the company makes before it says anything poetic. No ranks ("master"), no
+ * prices (parked by the founder), no specs as headlines.
+ *
+ * Copy lines are drafts for the copy gates in CLAUDE.md §12. Nothing here may
+ * describe the shell-ID connector or the memory-to-geometry method before
+ * patent review.
  */
 export default function Home() {
   return (
     <>
       <main>
-        {/* I · Threshold (kit B) */}
+        {/* I · The threshold: what it is, in one look */}
         <Hero />
 
-        {/* II · The lobby with no floors */}
-        <Floor numeral="II" name="The lobby with no floors" tone="ink">
-          <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
-            Today’s AI is one voice for everything. It answers the painter and the negotiator in the
-            same tone, from the same memory. <span className="italic">A lobby with no floors.</span>
-          </p>
+        {/* II · Why now */}
+        <Floor numeral="II" name="Why now" tone="ink">
+          <div className="flex flex-col gap-8">
+            <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
+              Machines now make more than ever.{" "}
+              <span className="italic">People still want to become more.</span>
+            </p>
+            <p className="text-ivory-muted max-w-2xl text-[17px] leading-relaxed">
+              Today’s AI offers to write the poem, draw the image and finish the piece. For anyone
+              who practises a craft, that misses the point: the making is the point. We are building
+              the opposite, an AI that asks about your work and leaves the work to you.
+            </p>
+          </div>
         </Floor>
 
-        {/* III · The building */}
-        <Floor numeral="III" name="The building" id="building" tone="ivory">
+        {/* III · What it is */}
+        <Floor numeral="III" name="What it is" id="what" tone="ivory">
           <div className="grid gap-12 md:grid-cols-12 md:gap-6">
-            <div className="flex flex-col gap-8 md:col-span-7">
+            <div className="flex flex-col gap-10 md:col-span-7">
               <p className="font-display text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.12]">
-                Instead of walking to the third floor, you put on{" "}
-                <span className="italic">the third frame.</span>
+                Three things, made to work as one.
               </p>
-              <p className="text-ink-soft max-w-xl text-[17px] leading-relaxed">
-                Picture a building with a floor for each of your practices: the writing floor, the
-                ceramics floor, the kitchen. Each is fully realised, with its own mind and its own
-                memory. No one has that real estate, so each room is made small enough to wear. One
-                building, many floors, one owner.
-              </p>
+              <dl className="flex flex-col gap-8">
+                <Part
+                  label="The frame"
+                  text="Eyewear with open-ear audio, microphones and a small camera for single stills. No screen, ever. The frame itself is printed for your face."
+                />
+                <Part
+                  label="The mentor"
+                  text="One AI mentor for each craft you practise, shaped with people who practise that craft. Each has its own voice, its own character and its own memory of your work."
+                />
+                <Part
+                  label="The practice"
+                  text="A few simple rituals: opening a session, closing it, and finding a question waiting in the morning. They turn a tool into a habit of work."
+                />
+              </dl>
             </div>
-            <div className="md:col-span-5">
+            <div className="flex flex-col gap-4 md:col-span-5">
               <Building />
+              <p className="text-ink-soft text-[15px] leading-relaxed">
+                Think of a building with a floor for each of your practices. Each floor has its own
+                mentor, who remembers only what happened there.
+              </p>
             </div>
           </div>
         </Floor>
 
-        {/* IV · The minds */}
-        <Floor numeral="IV" name="The minds">
+        {/* IV · A session */}
+        <Floor numeral="IV" name="A session" id="session">
           <div className="flex flex-col gap-12">
             <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
-              Your artist remembers what moved you.{" "}
-              <span className="italic">Your businessman never heard about it.</span>
+              It speaks when you invite it.{" "}
+              <span className="italic">Otherwise it lets you work.</span>
             </p>
-            <div className="grid gap-8 md:grid-cols-2 md:gap-6">
-              <Mind
-                name="The artist"
-                text="She knows the exhibitions in your city, and which painting stopped you last spring. She asks what you saw in it."
+            <ol className="grid gap-10 md:grid-cols-2 md:gap-x-6 md:gap-y-12">
+              <Step
+                numeral="I"
+                title="Open"
+                text="A deliberate touch on the frame. You say what you want to work on today. The mentor recalls where you left off, then goes quiet."
               />
-              <Mind
-                name="The businessman"
-                text="He holds your negotiations: who conceded what, and the question you meant to ask next. He has never seen a painting of yours."
+              <Step
+                numeral="II"
+                title="Work"
+                text="Ask it something, or say “look at this” and it takes one still, with a visible light. It answers about the work, briefly, and you can interrupt it at any time."
               />
+              <Step
+                numeral="III"
+                title="Close"
+                text="Close the session on purpose. The mentor names what you attempted, what held, and what to carry forward. A felt pulse says it has stopped listening."
+                mark={<Seal size={44} />}
+              />
+              <Step
+                numeral="IV"
+                title="Overnight"
+                text="While the frame rests in its case, the mentor goes back over the day. By morning it has one question for you. Never finished work."
+              />
+            </ol>
+          </div>
+        </Floor>
+
+        {/* V · Separate minds */}
+        <Floor numeral="V" name="One craft, one mind" tone="ivory">
+          <div className="flex flex-col gap-12">
+            <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
+              Your painting mentor remembers what moved you.{" "}
+              <span className="italic">Your writing mentor never heard about it.</span>
+            </p>
+            <p className="text-ink-soft max-w-2xl text-[17px] leading-relaxed">
+              Each mentor’s memory is kept apart from the others, by design and in the database, not
+              by a promise. Once in a while, and only if you allow it, your mentors meet in the
+              Salon, compare short notes, and leave you one observation that crosses your crafts.
+            </p>
+          </div>
+        </Floor>
+
+        {/* VI · Growth */}
+        <Floor numeral="VI" name="How a practice grows">
+          <div className="grid gap-12 md:grid-cols-12 md:gap-6">
+            <div className="flex flex-col gap-6 md:col-span-6">
+              <p className="font-display text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.12]">
+                Four stages, <span className="italic">earned in the work.</span>
+              </p>
+              <p className="text-ink-soft text-[17px] leading-relaxed">
+                No points, no streaks, no scores. When your practice changes, your mentor notices,
+                its way of working with you deepens, and your frame can be reprinted to mark it.
+              </p>
             </div>
-            <p className="text-ink-soft text-[17px]">What one knows, the other has never heard.</p>
+            <ol className="flex flex-col md:col-span-6">
+              {STAGES.map((stage, index) => (
+                <li
+                  key={stage}
+                  className="border-stone flex items-center gap-5 border-t py-4 last:border-b"
+                >
+                  <StageMark numeral={PAGE_PERSONA.numeral} stage={stage} />
+                  <span className="font-display text-2xl capitalize">{stage}</span>
+                  <span className="text-ink-soft ml-auto max-w-[16rem] text-right text-[15px]">
+                    {STAGE_LINES[index]}
+                  </span>
+                </li>
+              ))}
+            </ol>
           </div>
         </Floor>
 
-        {/* V · The ritual */}
-        <Floor numeral="V" name="The ritual" tone="ivory">
-          <div className="grid gap-12 md:grid-cols-2 md:gap-6">
-            <Step
-              label="The threshold"
-              title="Put a frame on and the room assembles around you."
-              text="The mentor opens with the question it held overnight, so each session continues the last."
-            />
-            <Step
-              label="The close"
-              title="Take the frame off deliberately."
-              text="Show the mentor the work and hear the crit. The loop is theirs now; it will be gestated by morning."
-              mark={<Seal size={52} />}
-            />
-          </div>
-          <p className="font-display text-[clamp(1.5rem,2.6vw,2rem)] leading-snug italic">
-            Delay is not a limitation. It is where the depth comes from.
-          </p>
-        </Floor>
-
-        {/* VI · Rest mode */}
-        <Floor numeral="VI" name="Rest mode">
-          <div className="grid gap-8 md:grid-cols-12 md:gap-6">
-            <p className="font-display text-[clamp(2.25rem,5vw,4rem)] leading-[1.02] font-light md:col-span-7">
-              A studio that works <span className="italic">while you sleep.</span>
+        {/* VII · What we refuse */}
+        <Floor numeral="VII" name="What we will not build" tone="ink">
+          <div className="grid gap-12 md:grid-cols-12 md:gap-6">
+            <p className="font-display text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.12] md:col-span-5">
+              What we leave out <span className="italic">is part of the design.</span>
             </p>
-            <p className="text-ink-soft text-[17px] leading-relaxed md:col-span-5 md:self-end">
-              While you are away, each mind returns to what you gave it. By morning there are
-              questions waiting for you. Never finished work: the work stays yours.
-            </p>
+            <ul className="flex flex-col md:col-span-7">
+              {REFUSALS.map((refusal) => (
+                <li
+                  key={refusal}
+                  className="border-ivory/30 border-t py-3.5 text-[17px] leading-snug last:border-b"
+                >
+                  {refusal}
+                </li>
+              ))}
+            </ul>
           </div>
         </Floor>
 
-        {/* VII · The Salon */}
-        <Floor numeral="VII" name="The Salon" tone="ivory">
-          <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
-            Once in a while, your minds meet. The Salon is that meeting,{" "}
-            <span className="italic">reserved for those who live here.</span>
-          </p>
-        </Floor>
-
-        {/* VIII · The shells */}
-        <Floor numeral="VIII" name="The shells" id="shells">
+        {/* VIII · The frame as an object */}
+        <Floor numeral="VIII" name="The shells" id="shells" tone="ivory">
           <div className="grid gap-12 md:grid-cols-12 md:gap-6">
             <div className="flex flex-col gap-6 md:col-span-7">
               <p className="font-display text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.12]">
-                Each mind has its own shell,{" "}
-                <span className="italic">designed in conversation</span> with its mentor.
+                An object made for your face,{" "}
+                <span className="italic">not a gadget made for everyone.</span>
               </p>
               <p className="text-ink-soft max-w-xl text-[17px] leading-relaxed">
-                Printed on demand in PA-11, a castor-oil-derived bio-nylon, then dyed and
-                vapor-smoothed. On-demand printing leaves no unsold stock. Every pair is singular.
+                One standard core holds the electronics. Around it sits a shell printed on demand in
+                PA-11, a bio-nylon made from castor oil, then dyed and smoothed by hand. A new shell
+                takes minutes to fit, so the object changes as your practice does.
               </p>
               <div className="grid grid-cols-2 gap-4">
                 <Photograph subject="the shell, held" className="aspect-square" />
@@ -136,35 +197,32 @@ export default function Home() {
           </div>
         </Floor>
 
-        {/* IX · Presence */}
-        <Floor numeral="IX" name="Presence" tone="ivory">
-          <div className="flex flex-col gap-10">
+        {/* IX · Who it is for */}
+        <Floor numeral="IX" name="Who it is for">
+          <div className="flex flex-col gap-8">
             <p className="font-display max-w-3xl text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15]">
-              Choose the <span className="italic">rhythm</span> of your practice.
+              For people who make for love, <span className="italic">and take it seriously.</span>
             </p>
-            <ul className="grid gap-6 md:grid-cols-3">
-              {TIERS.map((tier) => (
-                <li key={tier.name} className="border-ink flex flex-col gap-3 border-t pt-4">
-                  <h3 className="font-display text-3xl">{tier.name}</h3>
-                  <p className="text-[17px]">{tier.rhythm}</p>
-                  <p className="text-ink-soft">{tier.minds}</p>
-                  <p className="label text-muted mt-2">{tier.price} a month</p>
-                </li>
-              ))}
-            </ul>
+            <p className="text-ink-soft max-w-2xl text-[17px] leading-relaxed">
+              The designer who paints in the evening. The engineer back at the wheel after ten
+              years. The writer who also cooks and draws. Several crafts, practised with care, and
+              no one who sees the whole of it. The workshop used to give people a teacher at the
+              bench. We want to give that to anyone, wherever they make.
+            </p>
           </div>
         </Floor>
 
-        {/* X · The waitlist */}
-        <Floor numeral="X" name="The founding waitlist" id="waitlist">
+        {/* X · The founding circle */}
+        <Floor numeral="X" name="The founding circle" id="waitlist" tone="ivory">
           <div className="grid gap-12 md:grid-cols-12 md:gap-6">
             <div className="flex flex-col gap-6 md:col-span-4">
               <p className="font-display text-[clamp(2.25rem,4vw,3.25rem)] leading-[1.05] font-light">
-                The founding <span className="italic">cohort.</span>
+                Where we are <span className="italic">today.</span>
               </p>
               <p className="text-ink-soft text-[17px] leading-relaxed">
-                It is small and it comes first. Its members shape the first minds, and their
-                sessions are studied closely, with their consent.
+                Perspective Artifacts is in development in Paris. The mentors run first on a phone,
+                opened with a small printed key; the eyewear follows. A small founding circle uses
+                it in their own practice and shapes what comes next, with their consent.
               </p>
             </div>
             <div className="md:col-span-8">
@@ -186,6 +244,22 @@ export default function Home() {
   );
 }
 
+const STAGE_LINES = [
+  "The mentor learns how you work.",
+  "It names your habits, and challenges them.",
+  "Longer critique, and the traditions behind your craft.",
+  "You work as peers. The frame carries your own mark.",
+] as const;
+
+const REFUSALS = [
+  "No screen in the eyewear. It is audio first.",
+  "It never makes the work: no generated images, text or music.",
+  "No video. Single stills, only when you ask, with a visible light.",
+  "It does not listen until you open a session.",
+  "No feed, no streaks, no scores.",
+  "Your work is never used to train AI models.",
+] as const;
+
 /** The threshold: bone field, one object, one door (kit B). */
 function Hero() {
   return (
@@ -198,14 +272,14 @@ function Hero() {
           <Wordmark variant="horizontal" className="text-2xl" />
         </a>
         <div className="flex flex-wrap items-center gap-7 text-[15px]">
-          <a href="#building" className="text-ink hover:text-oxblood py-3">
-            The building
+          <a href="#what" className="text-ink hover:text-oxblood py-3">
+            What it is
           </a>
-          <a href="#shells" className="text-ink hover:text-oxblood py-3">
-            The shells
+          <a href="#session" className="text-ink hover:text-oxblood py-3">
+            A session
           </a>
           <a href="#waitlist" className="text-ink hover:text-oxblood border-ink border-b py-3">
-            Founding waitlist
+            Founding circle
           </a>
         </div>
       </nav>
@@ -213,24 +287,26 @@ function Hero() {
       <div className="mx-auto flex w-full max-w-[1440px] grow flex-wrap items-center gap-[clamp(32px,5vw,72px)] px-[clamp(20px,5vw,72px)] py-[clamp(40px,6vw,88px)]">
         <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-7">
           <span className="label text-muted tracking-[0.08em]">
-            One intelligent core, many selves
+            A mentor for each craft you practise
           </span>
           <h1 className="font-display text-[clamp(44px,5.6vw,84px)] leading-[1.02] font-light tracking-[-0.015em]">
-            You wear the glasses and you accept{" "}
-            <span className="italic">who you are becoming.</span>
+            AI that helps you make, <span className="italic">and never makes it for you.</span>
           </h1>
           <p className="text-ink-soft max-w-[34rem] text-[19px] leading-[1.6]">
-            A wearable system of discipline-specific minds. Each frame is a room for one practice,
-            with its own mentor, its own memory and its own light.
+            Perspective Artifacts makes eyewear with a mentor inside: one for each craft you
+            practise. It listens only when you invite it, asks about your work, remembers your
+            practice, and leaves the making to you.
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <a
               href="#waitlist"
               className="bg-ink text-ivory hover:bg-ink-soft hover:text-ivory inline-flex min-h-[52px] items-center justify-center px-7 text-base font-medium"
             >
-              Join the founding waitlist
+              Join the founding circle
             </a>
-            <span className="label text-muted">Limited · instrumented · first</span>
+            <a href="#session" className="text-ink border-ink border-b py-1">
+              See how a session works
+            </a>
           </div>
         </div>
 
@@ -265,40 +341,40 @@ function Hero() {
 
       <div className="border-stone label text-muted mx-auto flex w-full max-w-[1440px] flex-wrap justify-between gap-3 border-t px-[clamp(20px,5vw,72px)] py-[18px]">
         <span>Floor I of X — the threshold</span>
-        <span>Designed in Paris</span>
+        <span>In development · Paris</span>
       </div>
     </section>
   );
 }
 
-function Mind({ name, text }: { name: string; text: string }) {
+function Part({ label, text }: { label: string; text: string }) {
   return (
-    <div className="border-stone flex flex-col gap-3 border-t pt-4">
-      <h3 className="font-display text-3xl">{name}</h3>
-      <p className="text-ink-soft max-w-md text-[17px] leading-relaxed">{text}</p>
+    <div className="border-stone flex flex-col gap-2 border-t pt-4">
+      <dt className="font-display text-3xl">{label}</dt>
+      <dd className="text-ink-soft max-w-xl text-[17px] leading-relaxed">{text}</dd>
     </div>
   );
 }
 
 function Step({
-  label,
+  numeral,
   title,
   text,
   mark,
 }: {
-  label: string;
+  numeral: string;
   title: string;
   text: string;
-  mark?: React.ReactNode;
+  mark?: ReactNode;
 }) {
   return (
-    <div className="flex flex-col gap-4">
-      <span className="label text-muted">{label}</span>
-      <div className="flex items-start gap-4">
+    <li className="border-stone flex flex-col gap-4 border-t pt-4">
+      <span className="label text-muted">{numeral}</span>
+      <div className="flex items-center gap-4">
         {mark}
         <h3 className="font-display text-[clamp(1.5rem,2.6vw,2rem)] leading-snug">{title}</h3>
       </div>
       <p className="text-ink-soft max-w-md text-[17px] leading-relaxed">{text}</p>
-    </div>
+    </li>
   );
 }

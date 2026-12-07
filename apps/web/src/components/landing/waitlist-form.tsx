@@ -62,7 +62,7 @@ export function WaitlistForm() {
             aria-describedby={errors.consent ? "consent-error" : undefined}
             className="accent-ink mt-1.5 h-4 w-4 shrink-0"
           />
-          <span>Write to me about the founding cohort. My details are used for nothing else.</span>
+          <span>Write to me about the founding circle. My details are used for nothing else.</span>
         </label>
         <FieldError id="consent-error" message={errors.consent} />
       </div>
@@ -73,11 +73,11 @@ export function WaitlistForm() {
           disabled={pending}
           className="bg-ink text-ivory px-6 py-3.5 text-base font-medium disabled:opacity-60"
         >
-          {pending ? "Sending…" : "Join the founding waitlist"}
+          {pending ? "Sending…" : "Join the founding circle"}
         </button>
         <p role="status" aria-live="polite" className="text-ink-soft text-base">
           {state.status === "closed"
-            ? "The founding waitlist is not open yet. Nothing you entered was kept."
+            ? "The founding circle is not open yet. Nothing you entered was kept."
             : null}
         </p>
       </div>
