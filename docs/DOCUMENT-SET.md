@@ -20,7 +20,7 @@
 
 | # | Document | Length | Says | Drawn from | Status |
 |---|---|---|---|---|---|
-| A1 | **One-pager** | 1 page | What we make, for whom, why now, what we refuse, where we are, the ask | Landing page (rebuilt 2026-12-07), Concept Overview | To write |
+| A1 | **One-pager** | 1 page | What we make, for whom, why now, what we refuse, where we are, the ask | Landing page (rebuilt 2026-12-07), Concept Overview | **v0.1 drafted 2026-12-09**: `docs/outgoing/`, route `/one-pager`. Founder line and contact address to fill |
 | A2 | **Company overview** | 6–10 pages | A1 at length: the problem, the product (frame, mentor, practice), a session, the stages, the refusal list, team, phase, next steps | Concept Overview, Product and Ritual System, PHASES | To write |
 | A3 | **Short and long bios, founder** | ½ page | The founder's practice and trade background; why this founder | Founder | To write |
 | A4 | **FAQ** | 2–3 pages | "Is it smart glasses?", "Does it make art?", "What does it record?", "Why eyewear?", "Why Paris?" | STRATEGY-ALIGNMENT §2, Product and Ritual System p.13 | To write |
